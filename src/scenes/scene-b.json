@@ -1,0 +1,225 @@
+{
+  "id": "b",
+  "title": "vignettes.b.title",
+  "intent": {
+    "detail": "subgraph",
+    "layout": {
+      "kind": "organic",
+      "anchor": "ing-fennel"
+    },
+    "visibleNodes": [
+      "ing-fennel",
+      "ing-celery",
+      "recipe-pasta-fennel",
+      "recipe-bolognese",
+      "recipe-caponata"
+    ],
+    "visiblePredicates": [
+      "usesIngredient",
+      "canSubstituteFor"
+    ],
+    "highlights": [
+      "ing-fennel",
+      "ing-celery"
+    ],
+    "focalPadding": 100
+  },
+  "overrides": {
+    "positions": {
+      "ing-fennel": {
+        "x": 1240,
+        "y": 880
+      },
+      "ing-celery": {
+        "x": 1350,
+        "y": 780
+      }
+    }
+  },
+  "computed": {
+    "positions": {
+      "ing-fennel": {
+        "x": 771,
+        "y": 1078,
+        "w": 96,
+        "h": 28
+      },
+      "ing-celery": {
+        "x": 1671,
+        "y": 1078,
+        "w": 96,
+        "h": 28
+      },
+      "recipe-pasta-fennel": {
+        "x": 1135,
+        "y": 951,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-bolognese": {
+        "x": 1330,
+        "y": 489,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-caponata": {
+        "x": 1290,
+        "y": 1287,
+        "w": 200,
+        "h": 56
+      }
+    },
+    "cameras": {
+      "default": {
+        "viewBox": "623 361 1196 1054"
+      },
+      "ask-clicked": {
+        "viewBox": "623 522 1196 756"
+      },
+      "world-opener": {
+        "viewBox": "623 361 1196 1054"
+      }
+    },
+    "beatPositions": {
+      "ask-clicked": {
+        "recipe-bolognese": {
+          "x": 1330,
+          "y": 650,
+          "w": 200,
+          "h": 56
+        },
+        "recipe-caponata": {
+          "x": 1290,
+          "y": 1150,
+          "w": 200,
+          "h": 56
+        }
+      }
+    },
+    "zoomTargets": {
+      "world-opener": {
+        "viewBox": "623 361 1196 1054"
+      },
+      "ask-clicked": {
+        "viewBox": "623 522 1196 756"
+      }
+    },
+    "nodeZoomTransitions": {
+      "world-opener": {
+        "ing-fennel": {
+          "fromX": 771,
+          "fromY": 1078,
+          "toX": 1240,
+          "toY": 880,
+          "fromW": 96,
+          "fromH": 28,
+          "toW": 96,
+          "toH": 28
+        },
+        "ing-celery": {
+          "fromX": 1671,
+          "fromY": 1078,
+          "toX": 1350,
+          "toY": 780,
+          "fromW": 96,
+          "fromH": 28,
+          "toW": 96,
+          "toH": 28
+        },
+        "recipe-pasta-fennel": {
+          "fromX": 1135,
+          "fromY": 951,
+          "toX": 1135,
+          "toY": 951,
+          "fromW": 200,
+          "fromH": 56,
+          "toW": 200,
+          "toH": 56
+        },
+        "recipe-bolognese": {
+          "fromX": 1330,
+          "fromY": 489,
+          "toX": 1330,
+          "toY": 650,
+          "fromW": 200,
+          "fromH": 56,
+          "toW": 200,
+          "toH": 56
+        },
+        "recipe-caponata": {
+          "fromX": 1290,
+          "fromY": 1287,
+          "toX": 1290,
+          "toY": 1150,
+          "fromW": 200,
+          "fromH": 56,
+          "toW": 200,
+          "toH": 56
+        }
+      }
+    }
+  },
+  "beats": [
+    {
+      "id": "world-opener",
+      "ctaKey": "b.cta.ask",
+      "visibleNodes": null,
+      "worldView": true,
+      "focalCluster": [
+        "recipe-pasta-fennel",
+        "recipe-bolognese",
+        "recipe-caponata",
+        "ing-fennel",
+        "ing-celery"
+      ],
+      "fadeNonFocalOnZoom": true
+    },
+    {
+      "id": "ask-clicked",
+      "ctaKey": null,
+      "lintSkip": true,
+      "showEdgeLabels": true,
+      "edgeLabelPredicates": [
+        "canSubstituteFor"
+      ],
+      "visibleNodes": [
+        "ing-fennel",
+        "ing-celery",
+        "recipe-pasta-fennel",
+        "recipe-bolognese",
+        "recipe-caponata"
+      ],
+      "visiblePredicates": [
+        "usesIngredient",
+        "canSubstituteFor"
+      ],
+      "highlight": [
+        "ing-fennel",
+        "ing-celery"
+      ],
+      "positionOverrides": {
+        "recipe-bolognese": {
+          "x": 1330,
+          "y": 650
+        },
+        "recipe-caponata": {
+          "x": 1290,
+          "y": 1150
+        }
+      },
+      "focalCluster": [
+        "ing-fennel",
+        "ing-celery",
+        "recipe-pasta-fennel",
+        "recipe-bolognese",
+        "recipe-caponata"
+      ],
+      "dockKeys": [
+        "b.dockHeader",
+        "b.answers.pastaFennel",
+        "b.answers.bolognese",
+        "b.answers.caponata"
+      ]
+    }
+  ]
+}

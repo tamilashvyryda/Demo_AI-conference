@@ -1,0 +1,319 @@
+{
+  "chrome": {
+    "brand": "KitchenMind",
+    "sidebar": {
+      "vignettesHeader": "Vignettes",
+      "ontologyHeader": "Ontology"
+    },
+    "topbar": {
+      "themeToggle": "Theme",
+      "beatLabel": "Beat",
+      "statusLive": "Live",
+      "statusThinking": "Thinking…"
+    },
+    "continueTo": "Continue"
+  },
+  "vignettes": {
+    "a": { "title": "A — Ingest" },
+    "b": { "title": "B — Reason" },
+    "c": { "title": "C — Optimise" },
+    "d": { "title": "D — Adapt" },
+    "e": { "title": "E — Automate" }
+  },
+  "dock": {
+    "empty": "Click a CTA to begin."
+  },
+  "a": {
+    "cta": {
+      "extract": "Extract",
+      "continue": "Continue",
+      "scaffoldOpener": "Start ingesting"
+    },
+    "prompts": {
+      "scaffoldOpener": "Learn my favourite recipes from the material provided.",
+      "malzer": "Read Tim Mälzer's fennel-pasta recipe from his blog.",
+      "grandma": "Add Oma's apple cake recipe.",
+      "mixed": "Index these cookbook pages, the YouTube clip and the chickpea-curry blog."
+    },
+    "narration": {
+      "scaffoldOpener": "Home cooking is a process: procure, plan, prep, cook. Each step uses tools and recipes. The scaffold comes first; the instances fill in."
+    },
+    "chefs": {
+      "handwritten": "Family · handwritten card",
+      "blog": "Tim Mälzer · Blog",
+      "magazine": "Cornelia Poletto · Magazin",
+      "cookbook": "Steffen Henssler · Kochbuch",
+      "tinned": "Marigold Konserven · Etikett",
+      "dietary": "Ernährungsleitfaden",
+      "sisigYoutube": "Tita Bernadette · YouTube",
+      "stifadoCookbook": "Yiayia's Kitchen · Kochbuch",
+      "chickpeaBlog": "Weeknight Bowl · Blog",
+      "pastaPackage": "Mühlenstolz Pasta · Etikett",
+      "oliveOilBottle": "Tenuta L'Oliveto · Etikett"
+    }
+  },
+  "b": {
+    "prompt": "How can I use up the fennel before it goes bad?",
+    "cta": { "ask": "Ask" },
+    "dockHeader": "Suggestions",
+    "answers": {
+      "pastaFennel": {
+        "title": "Pasta with fennel sauce",
+        "action": "Cook pasta with fennel sauce"
+      },
+      "bolognese": {
+        "title": "Spaghetti bolognese",
+        "action": "Cook bolognese — swap celery for fennel in soffritto"
+      },
+      "caponata": {
+        "title": "Caponata",
+        "action": "Cook caponata — swap celery for fennel"
+      }
+    }
+  },
+  "c": {
+    "prompt": "Tonight's bolognese needs to be faster than usual — how can we make it work?",
+    "prompt2": "How much time do I save?",
+    "cta": { "suggestChanges": "Analyze", "shaveTime": "Optimize", "showImpact": "Compare" },
+    "dockHeader": "Process changes",
+    "moves": {
+      "substitute": {
+        "name": "Substitute",
+        "body": "Pressure-cook the simmer instead of a 2-hour braise.",
+        "saving": "−95 min"
+      },
+      "parallelise": {
+        "name": "Parallelise",
+        "body": "Cook pasta during the now-shortened pressure-simmer.",
+        "saving": "−12 min"
+      },
+      "skip": {
+        "name": "Skip",
+        "body": "Drop the parmesan finish, optional flavour.",
+        "saving": "−3 min"
+      }
+    },
+    "impact": {
+      "originalLabel": "Original",
+      "originalValue": "158 min",
+      "optimisedLabel": "Optimised",
+      "optimisedValue": "48 min",
+      "savingBadge": "saves 1h 50m"
+    }
+  },
+  "d": {
+    "prompt": "My partner went vegetarian. Which recipes already fit?",
+    "prompt1": "My partner went vegetarian. Which recipes already fit?",
+    "prompt2": "Adapt our Bolognese recipe so we can still cook it.",
+    "cta": {
+      "classify": "Classify",
+      "substitute": "Substitute"
+    },
+    "classified": {
+      "header": "Classification",
+      "alreadyFit": "5 recipes satisfy the new rule unmodified",
+      "needSwap": "3 recipes need one swap (bolognese, stifado, sisig)"
+    },
+    "summary": "Bolognese adapted: substitute beef mince with lentils. Same recipe, vegetarian-compliant."
+  },
+  "e": {
+    "prompts": {
+      "connect": "Connect to my household apps.",
+      "plan": "Help me plan my dinners this week."
+    },
+    "cta": { "connect": "Connect", "plan": "Plan", "execute": "Execute", "done": "Done" },
+    "contextPanel": {
+      "header": "Agent context"
+    },
+    "actionPanel": {
+      "header": "Agent actions"
+    },
+    "read": {
+      "gathering": "Gathering context…",
+      "pantry": "Checking pantry… missing lentils, celery and fennel.",
+      "calendar": "Looking at calendar… dinners free all week.",
+      "budget": "Checking food budget… €127 available this week."
+    },
+    "actions": {
+      "calMon":         { "title": "Calendar event added",  "subtitle": "Mon · Pasta with fennel sauce" },
+      "calTue":         { "title": "Calendar event added",  "subtitle": "Tue · Bolognese (lentils)" },
+      "calTuePreheat":  { "title": "Preheat reminder set",  "subtitle": "Tue 18:42 · 200°C" },
+      "calWed":         { "title": "Calendar event added",  "subtitle": "Wed · Caponata" },
+      "calFri":         { "title": "Calendar event added",  "subtitle": "Fri · Tomatensuppe" },
+      "shopLentils":    { "title": "Added to shopping list", "subtitle": "+ lentils" },
+      "shopFennel":     { "title": "Added to shopping list", "subtitle": "+ fennel" },
+      "shopCelery":     { "title": "Added to shopping list", "subtitle": "+ celery" }
+    },
+    "connectors": {
+      "calendar": "Calendar",
+      "pantry": "Pantry",
+      "shopping": "Shopping list",
+      "budget": "Budget"
+    }
+  },
+  "nodes": {
+    "type": {
+      "Recipe": "Recipe",
+      "Step": "Step",
+      "Ingredient": "Ingredient",
+      "Equipment": "Equipment",
+      "DietaryRule": "Dietary rule",
+      "Source": "Source",
+      "Calendar": "Calendar",
+      "Pantry": "Pantry",
+      "ShoppingList": "Shopping list",
+      "Budget": "Budget"
+    },
+    "predicate": {
+      "hasStep": "has step",
+      "usesIngredient": "uses",
+      "usesEquipment": "uses",
+      "canSubstituteFor": "can substitute for",
+      "governedBy": "governed by",
+      "extractedFrom": "extracted from",
+      "branchesOn": "branches on"
+    },
+    "recipe": {
+      "pastaFennel": "Pasta with fennel sauce",
+      "bolognese": "Spaghetti bolognese",
+      "caponata": "Caponata",
+      "apfelkuchen": "Apfelkuchen nach Omas Art",
+      "tomatensuppe": "Tomatensuppe",
+      "sisig": "Tita Bernadette's Sisig",
+      "stifado": "Stifado",
+      "chickpeaCurry": "Chickpea curry"
+    },
+    "ingredient": {
+      "pasta": "pasta",
+      "fennel": "fennel",
+      "celery": "celery",
+      "onion": "onion",
+      "garlic": "garlic",
+      "whiteWine": "white wine",
+      "vegStock": "vegetable stock",
+      "oliveOil": "olive oil",
+      "parmesan": "parmesan",
+      "beefMince": "beef mince",
+      "lentils": "lentils",
+      "carrot": "carrot",
+      "tomatoPassata": "tomato passata",
+      "redWine": "red wine",
+      "aubergine": "aubergine",
+      "tomato": "tomato",
+      "vinegar": "vinegar",
+      "apple": "apple",
+      "flour": "flour",
+      "butter": "butter",
+      "sugar": "sugar",
+      "bayLeaves": "bay leaves",
+      "milk": "milk",
+      "capers": "capers",
+      "raisins": "raisins",
+      "lemonZest": "lemon zest",
+      "cinnamon": "cinnamon",
+      "cremeFraiche": "crème fraîche",
+      "porkBelly": "pork belly",
+      "soySauce": "soy sauce",
+      "calamansi": "calamansi",
+      "egg": "egg",
+      "chili": "chili",
+      "beefShank": "beef shank",
+      "chickpeas": "chickpeas",
+      "coconutMilk": "coconut milk",
+      "currySpice": "curry spice",
+      "mushrooms": "mushrooms",
+      "jackfruit": "jackfruit"
+    },
+    "equipment": {
+      "pot": "pot",
+      "sautePan": "sauté pan",
+      "dutchOven": "dutch oven",
+      "pressureCooker": "pressure cooker",
+      "oven": "oven",
+      "bakingTin": "baking tin",
+      "grill": "grill"
+    },
+    "dietary": {
+      "partnerVegetarian": "vegetarian"
+    },
+    "substitution": {
+      "bolognese": "beef → lentils",
+      "stifado": "beef → mushrooms",
+      "sisig": "pork → jackfruit"
+    },
+    "source": {
+      "handwritten": "Handwritten card",
+      "blog": "Cooking blog",
+      "magazine": "Magazine spread",
+      "cookbook": "Cookbook page",
+      "tinned": "Tinned-food label",
+      "sisigYoutube": "YouTube clip",
+      "stifadoCookbook": "Cookbook page",
+      "chickpeaBlog": "Recipe blog",
+      "pastaPackage": "Pasta package",
+      "oliveOilBottle": "Olive-oil bottle"
+    },
+    "process": {
+      "domain": "Process",
+      "homeCooking": "Home cooking"
+    },
+    "processStep": {
+      "procure": "Procure",
+      "plan": "Plan",
+      "prep": "Prep",
+      "cook": "Cook"
+    },
+    "class": {
+      "recipe": "Recipe"
+    },
+    "tool": {
+      "calendar": "Calendar API",
+      "pantry": "Pantry API",
+      "shoppingList": "Shopping list API",
+      "budget": "Budget API"
+    },
+    "connector": {
+      "calendar": "Calendar",
+      "pantry": "Pantry",
+      "shopping": "Shopping list",
+      "budget": "Budget"
+    },
+    "step": {
+      "bol1": { "short": "1 · Soffritto",      "full": "Sweat finely diced carrot, celery and onion in olive oil + butter until soft and sweet." },
+      "bol2": { "short": "2 · Brown mince",    "full": "Add 500g beef mince to the soffritto; brown well, breaking up clumps." },
+      "bol3": { "short": "3 · Deglaze",        "full": "Deglaze with a generous splash of dry white wine; reduce until almost dry." },
+      "bol4": { "short": "4 · Tomato + milk",  "full": "Stir in tomato passata + a splash of milk + a bay leaf; season with salt and pepper." },
+      "bol5": { "short": "5 · Slow simmer",    "full": "Cover and simmer on the lowest heat for two hours; the sauce should barely move." },
+      "bol6": { "short": "6 · Cook pasta",     "full": "Cook pasta in well-salted water to one minute shy of the package time." },
+      "bol7": { "short": "7 · Toss + serve",   "full": "Drain the pasta; toss through the sauce; finish with grated parmesan." },
+      "pf1": { "short": "1 · Slice fennel",   "full": "Trim the fennel; reserve the fronds; slice the bulbs thinly." },
+      "pf2": { "short": "2 · Sauté",          "full": "Soften fennel, onion and garlic in olive oil until translucent and sweet." },
+      "pf3": { "short": "3 · Deglaze",        "full": "Add a generous splash of white wine; let it reduce." },
+      "pf4": { "short": "4 · Simmer",         "full": "Pour in vegetable stock and simmer until the fennel is silky." },
+      "pf5": { "short": "5 · Cook pasta",     "full": "Cook the pasta in salted water; drain a minute early." },
+      "pf6": { "short": "6 · Combine",        "full": "Toss the pasta into the fennel sauce; finish with parmesan and reserved fronds." },
+      "cap1": { "short": "1 · Salt aubergine", "full": "Dice the aubergine, salt generously, rest 10 minutes; pat dry." },
+      "cap2": { "short": "2 · Fry vegetables", "full": "Fry the aubergine in olive oil until deep gold; add onion, celery, tomato." },
+      "cap3": { "short": "3 · Sweet-sour",     "full": "Finish with red-wine vinegar and a pinch of sugar; cool to room temperature." },
+      "apf1": { "short": "1 · Mix dough",      "full": "Cream butter and sugar; fold in flour and sliced apples." },
+      "apf2": { "short": "2 · Bake",           "full": "Bake at 180 °C for 50 minutes until the top is golden and the apples soft." },
+      "ts1": { "short": "1 · Sweat aromatics", "full": "Sweat onion and garlic in olive oil over low heat until translucent." },
+      "ts2": { "short": "2 · Simmer",          "full": "Add tomato passata and vegetable stock; simmer 20 minutes; season to taste." },
+      "sis1": { "short": "1 · Grill pork",      "full": "Grill the pork belly until charred on the edges; rest, then chop finely." },
+      "sis2": { "short": "2 · Aromatics",       "full": "Sauté onion, garlic and chili until fragrant and starting to caramelise." },
+      "sis3": { "short": "3 · Combine + season","full": "Add the chopped pork to the pan; season with soy sauce and calamansi juice." },
+      "sis4": { "short": "4 · Sizzle",          "full": "Transfer to a hot cast-iron platter; let everything crisp and sizzle." },
+      "sis5": { "short": "5 · Crack egg",       "full": "Crack a raw egg yolk on top; serve immediately so the diner stirs it in." },
+      "sti1": { "short": "1 · Sear beef",       "full": "Sear the beef shank in the dutch oven on all sides until deeply browned." },
+      "sti2": { "short": "2 · Aromatics",       "full": "Add the pearl onions and garlic; cook until they catch a little colour." },
+      "sti3": { "short": "3 · Deglaze",         "full": "Pour in red wine and tomato passata; scrape up the fond." },
+      "sti4": { "short": "4 · Slow simmer",     "full": "Tuck in bay leaves; cover and simmer on the lowest heat for two hours." },
+      "sti5": { "short": "5 · Rest + serve",    "full": "Rest off the heat for 10 minutes; serve with crusty bread." },
+      "cc1": { "short": "1 · Sweat aromatics", "full": "Sweat onion and garlic in olive oil until soft and fragrant." },
+      "cc2": { "short": "2 · Bloom spice",     "full": "Add the curry spice and stir for a minute until aromatic." },
+      "cc3": { "short": "3 · Add tomato",      "full": "Stir in chopped tomato; cook down until the liquid releases." },
+      "cc4": { "short": "4 · Simmer",          "full": "Add chickpeas and coconut milk; simmer until the sauce thickens." },
+      "cc5": { "short": "5 · Finish",          "full": "Season to taste; serve over rice or with flatbread." }
+    }
+  }
+}

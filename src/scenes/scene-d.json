@@ -1,0 +1,266 @@
+{
+  "id": "d",
+  "title": "vignettes.d.title",
+  "intent": {
+    "detail": "subgraph",
+    "layout": {
+      "kind": "organic"
+    },
+    "visibleNodes": [
+      "recipe-pasta-fennel",
+      "recipe-bolognese",
+      "recipe-caponata",
+      "recipe-apfelkuchen",
+      "recipe-tomatensuppe",
+      "recipe-sisig",
+      "recipe-stifado",
+      "recipe-chickpea-curry",
+      "dietary-partner-vegetarian",
+      "sub-bolognese-meat",
+      "sub-stifado-meat",
+      "sub-sisig-meat",
+      "ing-beef-mince",
+      "ing-beef-shank",
+      "ing-pork-belly",
+      "ing-lentils",
+      "ing-mushrooms",
+      "ing-jackfruit"
+    ],
+    "visiblePredicates": [
+      "governedBy",
+      "hasSubstitution",
+      "from",
+      "to",
+      "reason",
+      "canSubstituteFor"
+    ],
+    "focalPadding": 80
+  },
+  "computed": {
+    "positions": {
+      "recipe-pasta-fennel": {
+        "x": 1135,
+        "y": 951,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-bolognese": {
+        "x": 1330,
+        "y": 489,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-caponata": {
+        "x": 1290,
+        "y": 1287,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-apfelkuchen": {
+        "x": 1733,
+        "y": 1251,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-tomatensuppe": {
+        "x": 1175,
+        "y": 666,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-sisig": {
+        "x": 441,
+        "y": 1114,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-stifado": {
+        "x": 850,
+        "y": 486,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-chickpea-curry": {
+        "x": 552,
+        "y": 714,
+        "w": 200,
+        "h": 56
+      },
+      "dietary-partner-vegetarian": {
+        "x": 1006,
+        "y": 805,
+        "w": 116,
+        "h": 32
+      },
+      "sub-bolognese-meat": {
+        "x": 1042,
+        "y": 188,
+        "w": 120,
+        "h": 32
+      },
+      "sub-stifado-meat": {
+        "x": 561,
+        "y": 396,
+        "w": 120,
+        "h": 32
+      },
+      "sub-sisig-meat": {
+        "x": 339,
+        "y": 946,
+        "w": 120,
+        "h": 32
+      },
+      "ing-beef-mince": {
+        "x": 1320,
+        "y": 127,
+        "w": 96,
+        "h": 28
+      },
+      "ing-beef-shank": {
+        "x": 561,
+        "y": 252,
+        "w": 96,
+        "h": 28
+      },
+      "ing-pork-belly": {
+        "x": 219,
+        "y": 1358,
+        "w": 96,
+        "h": 28
+      },
+      "ing-lentils": {
+        "x": 933,
+        "y": 94,
+        "w": 96,
+        "h": 28
+      },
+      "ing-mushrooms": {
+        "x": 311,
+        "y": 400,
+        "w": 96,
+        "h": 28
+      },
+      "ing-jackfruit": {
+        "x": 128,
+        "y": 1089,
+        "w": 96,
+        "h": 28
+      }
+    },
+    "cameras": {
+      "default": {
+        "viewBox": "0 0 1913 1452"
+      },
+      "classified": {
+        "viewBox": "261 378 1652 1017"
+      },
+      "substituted": {
+        "viewBox": "805 0 705 597"
+      }
+    },
+    "beatPositions": {
+      "substituted": {
+        "dietary-partner-vegetarian": {
+          "x": 1006,
+          "y": 489,
+          "w": 116,
+          "h": 32
+        }
+      }
+    },
+    "zoomTargets": {
+      "classified": {
+        "viewBox": "261 378 1652 1017"
+      },
+      "substituted": {
+        "viewBox": "805 0 705 597"
+      }
+    }
+  },
+  "beats": [
+    {
+      "id": "world-opener",
+      "ctaKey": "d.cta.classify",
+      "visibleNodes": null,
+      "visiblePredicates": [],
+      "worldView": true
+    },
+    {
+      "id": "classified",
+      "ctaKey": "d.cta.substitute",
+      "visibleNodes": [
+        "recipe-pasta-fennel",
+        "recipe-bolognese",
+        "recipe-caponata",
+        "recipe-apfelkuchen",
+        "recipe-tomatensuppe",
+        "recipe-sisig",
+        "recipe-stifado",
+        "recipe-chickpea-curry",
+        "dietary-partner-vegetarian"
+      ],
+      "visiblePredicates": [
+        "governedBy"
+      ],
+      "focalCluster": [
+        "recipe-pasta-fennel",
+        "recipe-bolognese",
+        "recipe-caponata",
+        "recipe-apfelkuchen",
+        "recipe-tomatensuppe",
+        "recipe-sisig",
+        "recipe-stifado",
+        "recipe-chickpea-curry",
+        "dietary-partner-vegetarian"
+      ],
+      "highlight": [
+        "recipe-bolognese",
+        "recipe-stifado",
+        "recipe-sisig"
+      ],
+      "highlightStyle": "attention",
+      "dockKeys": [
+        "d.classified.header",
+        "d.classified.alreadyFit",
+        "d.classified.needSwap"
+      ],
+      "lintSkip": true
+    },
+    {
+      "id": "substituted",
+      "ctaKey": null,
+      "visibleNodes": [
+        "recipe-bolognese",
+        "sub-bolognese-meat",
+        "ing-beef-mince",
+        "ing-lentils",
+        "dietary-partner-vegetarian"
+      ],
+      "visiblePredicates": [
+        "hasSubstitution",
+        "from",
+        "to",
+        "reason",
+        "usesIngredient"
+      ],
+      "focalCluster": [
+        "recipe-bolognese",
+        "sub-bolognese-meat",
+        "ing-beef-mince",
+        "ing-lentils",
+        "dietary-partner-vegetarian"
+      ],
+      "positionOverrides": {
+        "dietary-partner-vegetarian": {
+          "x": 1006,
+          "y": 489
+        }
+      },
+      "showEdgeLabels": true,
+      "dockKeys": [
+        "d.summary"
+      ],
+      "lintSkip": true
+    }
+  ]
+}

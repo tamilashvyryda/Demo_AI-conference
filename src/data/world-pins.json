@@ -1,0 +1,15 @@
+{
+  "$comment": "Hand-pin opt-in for layout-world.mjs. Pins the full cooking-process ontology scaffold per user direction (2026-05-31 round-2 layout pass): proc-home-cooking centre-left, class-recipe at the same y to the right, domain-process above with x between the two, 4 process steps along a ~90° arc to the lower-left of proc-home-cooking. Tool + DietaryClass nodes stay unpinned so they cluster naturally.",
+  "proc-home-cooking": { "x": 900,  "y": 800,  "pinned": true },
+  "class-recipe":      { "x": 1300, "y": 800,  "pinned": true },
+  "domain-process":    { "x": 1200, "y": 600,  "pinned": true },
+  "pstep-procure":     { "x": 500,  "y": 800,  "pinned": true },
+  "pstep-plan":        { "x": 553,  "y": 1000, "pinned": true },
+  "pstep-prep":        { "x": 700,  "y": 1146, "pinned": true },
+  "pstep-cook":        { "x": 900,  "y": 1200, "pinned": true },
+
+  "ing-fennel":        { "x": 600,  "y": 700,  "pinned": true },
+  "ing-celery":        { "x": 1500, "y": 700,  "pinned": true },
+
+  "tool-budget":       { "x": 857,  "y": 1219, "pinned": true }
+}

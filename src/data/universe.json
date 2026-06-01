@@ -1,0 +1,1944 @@
+{
+  "$schema": "Cooking-domain graph universe. Closed type catalogue per src/types.ts.",
+  "nodes": [
+    {
+      "id": "source-handwritten",
+      "type": "Source",
+      "labelKey": "nodes.source.handwritten",
+      "asset": "handwritten-card",
+      "kind": "family"
+    },
+    {
+      "id": "source-blog",
+      "type": "Source",
+      "labelKey": "nodes.source.blog",
+      "asset": "blog-screenshot",
+      "kind": "blog"
+    },
+    {
+      "id": "source-magazine",
+      "type": "Source",
+      "labelKey": "nodes.source.magazine",
+      "asset": "magazine-spread",
+      "kind": "magazine"
+    },
+    {
+      "id": "source-cookbook",
+      "type": "Source",
+      "labelKey": "nodes.source.cookbook",
+      "asset": "cookbook-page",
+      "kind": "cookbook"
+    },
+    {
+      "id": "source-tinned",
+      "type": "Source",
+      "labelKey": "nodes.source.tinned",
+      "asset": "tinned-food-label",
+      "kind": "label"
+    },
+    {
+      "id": "source-sisig-youtube",
+      "type": "Source",
+      "labelKey": "nodes.source.sisigYoutube",
+      "asset": "sisig-youtube",
+      "kind": "youtube"
+    },
+    {
+      "id": "source-stifado-cookbook",
+      "type": "Source",
+      "labelKey": "nodes.source.stifadoCookbook",
+      "asset": "stifado-cookbook",
+      "kind": "cookbook"
+    },
+    {
+      "id": "source-chickpea-blog",
+      "type": "Source",
+      "labelKey": "nodes.source.chickpeaBlog",
+      "asset": "chickpea-blog",
+      "kind": "blog"
+    },
+    {
+      "id": "dietary-partner-vegetarian",
+      "type": "DietaryRule",
+      "labelKey": "nodes.dietary.partnerVegetarian"
+    },
+    {
+      "id": "sub-bolognese-meat",
+      "type": "Substitution",
+      "labelKey": "nodes.substitution.bolognese"
+    },
+    {
+      "id": "sub-stifado-meat",
+      "type": "Substitution",
+      "labelKey": "nodes.substitution.stifado"
+    },
+    {
+      "id": "sub-sisig-meat",
+      "type": "Substitution",
+      "labelKey": "nodes.substitution.sisig"
+    },
+    {
+      "id": "recipe-pasta-fennel",
+      "type": "Recipe",
+      "labelKey": "nodes.recipe.pastaFennel",
+      "meta": {
+        "steps": 6,
+        "ingredients": 9,
+        "duration": 25
+      }
+    },
+    {
+      "id": "recipe-bolognese",
+      "type": "Recipe",
+      "labelKey": "nodes.recipe.bolognese",
+      "meta": {
+        "steps": 7,
+        "ingredients": 11,
+        "duration": 158
+      }
+    },
+    {
+      "id": "recipe-caponata",
+      "type": "Recipe",
+      "labelKey": "nodes.recipe.caponata",
+      "meta": {
+        "steps": 3,
+        "ingredients": 8,
+        "duration": 55
+      }
+    },
+    {
+      "id": "recipe-apfelkuchen",
+      "type": "Recipe",
+      "labelKey": "nodes.recipe.apfelkuchen",
+      "meta": {
+        "steps": 2,
+        "ingredients": 6,
+        "duration": 75
+      }
+    },
+    {
+      "id": "recipe-tomatensuppe",
+      "type": "Recipe",
+      "labelKey": "nodes.recipe.tomatensuppe",
+      "meta": {
+        "steps": 2,
+        "ingredients": 6,
+        "duration": 30
+      }
+    },
+    {
+      "id": "recipe-sisig",
+      "type": "Recipe",
+      "labelKey": "nodes.recipe.sisig",
+      "meta": {
+        "steps": 5,
+        "ingredients": 7,
+        "duration": 45
+      }
+    },
+    {
+      "id": "recipe-stifado",
+      "type": "Recipe",
+      "labelKey": "nodes.recipe.stifado",
+      "meta": {
+        "steps": 5,
+        "ingredients": 7,
+        "duration": 150
+      }
+    },
+    {
+      "id": "recipe-chickpea-curry",
+      "type": "Recipe",
+      "labelKey": "nodes.recipe.chickpeaCurry",
+      "meta": {
+        "steps": 5,
+        "ingredients": 7,
+        "duration": 20
+      }
+    },
+    {
+      "id": "ing-pasta",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.pasta"
+    },
+    {
+      "id": "ing-fennel",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.fennel"
+    },
+    {
+      "id": "ing-celery",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.celery"
+    },
+    {
+      "id": "ing-onion",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.onion"
+    },
+    {
+      "id": "ing-garlic",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.garlic"
+    },
+    {
+      "id": "ing-white-wine",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.whiteWine"
+    },
+    {
+      "id": "ing-veg-stock",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.vegStock"
+    },
+    {
+      "id": "ing-olive-oil",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.oliveOil"
+    },
+    {
+      "id": "ing-parmesan",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.parmesan"
+    },
+    {
+      "id": "ing-beef-mince",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.beefMince"
+    },
+    {
+      "id": "ing-lentils",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.lentils"
+    },
+    {
+      "id": "ing-carrot",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.carrot"
+    },
+    {
+      "id": "ing-tomato-passata",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.tomatoPassata"
+    },
+    {
+      "id": "ing-red-wine",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.redWine"
+    },
+    {
+      "id": "ing-aubergine",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.aubergine"
+    },
+    {
+      "id": "ing-tomato",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.tomato"
+    },
+    {
+      "id": "ing-vinegar",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.vinegar"
+    },
+    {
+      "id": "ing-apple",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.apple"
+    },
+    {
+      "id": "ing-flour",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.flour"
+    },
+    {
+      "id": "ing-butter",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.butter"
+    },
+    {
+      "id": "ing-sugar",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.sugar"
+    },
+    {
+      "id": "ing-bay-leaves",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.bayLeaves"
+    },
+    {
+      "id": "ing-milk",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.milk"
+    },
+    {
+      "id": "ing-capers",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.capers"
+    },
+    {
+      "id": "ing-raisins",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.raisins"
+    },
+    {
+      "id": "ing-lemon-zest",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.lemonZest"
+    },
+    {
+      "id": "ing-cinnamon",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.cinnamon"
+    },
+    {
+      "id": "ing-creme-fraiche",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.cremeFraiche"
+    },
+    {
+      "id": "ing-pork-belly",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.porkBelly"
+    },
+    {
+      "id": "ing-soy-sauce",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.soySauce"
+    },
+    {
+      "id": "ing-calamansi",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.calamansi"
+    },
+    {
+      "id": "ing-egg",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.egg"
+    },
+    {
+      "id": "ing-chili",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.chili"
+    },
+    {
+      "id": "ing-beef-shank",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.beefShank"
+    },
+    {
+      "id": "ing-chickpeas",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.chickpeas"
+    },
+    {
+      "id": "ing-coconut-milk",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.coconutMilk"
+    },
+    {
+      "id": "ing-curry-spice",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.currySpice"
+    },
+    {
+      "id": "ing-mushrooms",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.mushrooms"
+    },
+    {
+      "id": "ing-jackfruit",
+      "type": "Ingredient",
+      "labelKey": "nodes.ingredient.jackfruit"
+    },
+    {
+      "id": "eq-pot",
+      "type": "Equipment",
+      "labelKey": "nodes.equipment.pot"
+    },
+    {
+      "id": "eq-saute-pan",
+      "type": "Equipment",
+      "labelKey": "nodes.equipment.sautePan"
+    },
+    {
+      "id": "eq-dutch-oven",
+      "type": "Equipment",
+      "labelKey": "nodes.equipment.dutchOven"
+    },
+    {
+      "id": "eq-pressure",
+      "type": "Equipment",
+      "labelKey": "nodes.equipment.pressureCooker"
+    },
+    {
+      "id": "eq-oven",
+      "type": "Equipment",
+      "labelKey": "nodes.equipment.oven"
+    },
+    {
+      "id": "eq-baking-tin",
+      "type": "Equipment",
+      "labelKey": "nodes.equipment.bakingTin"
+    },
+    {
+      "id": "eq-grill",
+      "type": "Equipment",
+      "labelKey": "nodes.equipment.grill"
+    },
+    {
+      "id": "step-bol-1",
+      "type": "Step",
+      "labelKey": "nodes.step.bol1.short",
+      "nameFullKey": "nodes.step.bol1.full",
+      "duration": 10,
+      "lane": 0,
+      "tStart": 0,
+      "recipe": "recipe-bolognese"
+    },
+    {
+      "id": "step-bol-2",
+      "type": "Step",
+      "labelKey": "nodes.step.bol2.short",
+      "nameFullKey": "nodes.step.bol2.full",
+      "duration": 8,
+      "lane": 0,
+      "tStart": 10,
+      "recipe": "recipe-bolognese"
+    },
+    {
+      "id": "step-bol-3",
+      "type": "Step",
+      "labelKey": "nodes.step.bol3.short",
+      "nameFullKey": "nodes.step.bol3.full",
+      "duration": 3,
+      "lane": 0,
+      "tStart": 18,
+      "recipe": "recipe-bolognese"
+    },
+    {
+      "id": "step-bol-4",
+      "type": "Step",
+      "labelKey": "nodes.step.bol4.short",
+      "nameFullKey": "nodes.step.bol4.full",
+      "duration": 2,
+      "lane": 0,
+      "tStart": 21,
+      "recipe": "recipe-bolognese"
+    },
+    {
+      "id": "step-bol-5",
+      "type": "Step",
+      "labelKey": "nodes.step.bol5.short",
+      "nameFullKey": "nodes.step.bol5.full",
+      "duration": 120,
+      "lane": 0,
+      "tStart": 23,
+      "recipe": "recipe-bolognese"
+    },
+    {
+      "id": "step-bol-6",
+      "type": "Step",
+      "labelKey": "nodes.step.bol6.short",
+      "nameFullKey": "nodes.step.bol6.full",
+      "duration": 12,
+      "lane": 0,
+      "tStart": 143,
+      "recipe": "recipe-bolognese"
+    },
+    {
+      "id": "step-bol-7",
+      "type": "Step",
+      "labelKey": "nodes.step.bol7.short",
+      "nameFullKey": "nodes.step.bol7.full",
+      "duration": 3,
+      "lane": 0,
+      "tStart": 155,
+      "recipe": "recipe-bolognese"
+    },
+    {
+      "id": "step-pf-1",
+      "type": "Step",
+      "labelKey": "nodes.step.pf1.short",
+      "nameFullKey": "nodes.step.pf1.full",
+      "duration": 4,
+      "lane": 0,
+      "tStart": 0,
+      "recipe": "recipe-pasta-fennel"
+    },
+    {
+      "id": "step-pf-2",
+      "type": "Step",
+      "labelKey": "nodes.step.pf2.short",
+      "nameFullKey": "nodes.step.pf2.full",
+      "duration": 6,
+      "lane": 0,
+      "tStart": 4,
+      "recipe": "recipe-pasta-fennel"
+    },
+    {
+      "id": "step-pf-3",
+      "type": "Step",
+      "labelKey": "nodes.step.pf3.short",
+      "nameFullKey": "nodes.step.pf3.full",
+      "duration": 2,
+      "lane": 0,
+      "tStart": 10,
+      "recipe": "recipe-pasta-fennel"
+    },
+    {
+      "id": "step-pf-4",
+      "type": "Step",
+      "labelKey": "nodes.step.pf4.short",
+      "nameFullKey": "nodes.step.pf4.full",
+      "duration": 6,
+      "lane": 0,
+      "tStart": 12,
+      "recipe": "recipe-pasta-fennel"
+    },
+    {
+      "id": "step-pf-5",
+      "type": "Step",
+      "labelKey": "nodes.step.pf5.short",
+      "nameFullKey": "nodes.step.pf5.full",
+      "duration": 12,
+      "lane": 0,
+      "tStart": 12,
+      "recipe": "recipe-pasta-fennel"
+    },
+    {
+      "id": "step-pf-6",
+      "type": "Step",
+      "labelKey": "nodes.step.pf6.short",
+      "nameFullKey": "nodes.step.pf6.full",
+      "duration": 3,
+      "lane": 0,
+      "tStart": 24,
+      "recipe": "recipe-pasta-fennel"
+    },
+    {
+      "id": "step-cap-1",
+      "type": "Step",
+      "labelKey": "nodes.step.cap1.short",
+      "nameFullKey": "nodes.step.cap1.full",
+      "duration": 10,
+      "lane": 0,
+      "tStart": 0,
+      "recipe": "recipe-caponata"
+    },
+    {
+      "id": "step-cap-2",
+      "type": "Step",
+      "labelKey": "nodes.step.cap2.short",
+      "nameFullKey": "nodes.step.cap2.full",
+      "duration": 20,
+      "lane": 0,
+      "tStart": 10,
+      "recipe": "recipe-caponata"
+    },
+    {
+      "id": "step-cap-3",
+      "type": "Step",
+      "labelKey": "nodes.step.cap3.short",
+      "nameFullKey": "nodes.step.cap3.full",
+      "duration": 15,
+      "lane": 0,
+      "tStart": 30,
+      "recipe": "recipe-caponata"
+    },
+    {
+      "id": "step-apf-1",
+      "type": "Step",
+      "labelKey": "nodes.step.apf1.short",
+      "nameFullKey": "nodes.step.apf1.full",
+      "duration": 15,
+      "lane": 0,
+      "tStart": 0,
+      "recipe": "recipe-apfelkuchen"
+    },
+    {
+      "id": "step-apf-2",
+      "type": "Step",
+      "labelKey": "nodes.step.apf2.short",
+      "nameFullKey": "nodes.step.apf2.full",
+      "duration": 50,
+      "lane": 0,
+      "tStart": 15,
+      "recipe": "recipe-apfelkuchen"
+    },
+    {
+      "id": "step-ts-1",
+      "type": "Step",
+      "labelKey": "nodes.step.ts1.short",
+      "nameFullKey": "nodes.step.ts1.full",
+      "duration": 8,
+      "lane": 0,
+      "tStart": 0,
+      "recipe": "recipe-tomatensuppe"
+    },
+    {
+      "id": "step-ts-2",
+      "type": "Step",
+      "labelKey": "nodes.step.ts2.short",
+      "nameFullKey": "nodes.step.ts2.full",
+      "duration": 20,
+      "lane": 0,
+      "tStart": 8,
+      "recipe": "recipe-tomatensuppe"
+    },
+    {
+      "id": "step-sis-1",
+      "type": "Step",
+      "labelKey": "nodes.step.sis1.short",
+      "nameFullKey": "nodes.step.sis1.full",
+      "duration": 15,
+      "lane": 0,
+      "tStart": 0,
+      "recipe": "recipe-sisig"
+    },
+    {
+      "id": "step-sis-2",
+      "type": "Step",
+      "labelKey": "nodes.step.sis2.short",
+      "nameFullKey": "nodes.step.sis2.full",
+      "duration": 10,
+      "lane": 0,
+      "tStart": 15,
+      "recipe": "recipe-sisig"
+    },
+    {
+      "id": "step-sis-3",
+      "type": "Step",
+      "labelKey": "nodes.step.sis3.short",
+      "nameFullKey": "nodes.step.sis3.full",
+      "duration": 8,
+      "lane": 0,
+      "tStart": 25,
+      "recipe": "recipe-sisig"
+    },
+    {
+      "id": "step-sis-4",
+      "type": "Step",
+      "labelKey": "nodes.step.sis4.short",
+      "nameFullKey": "nodes.step.sis4.full",
+      "duration": 6,
+      "lane": 0,
+      "tStart": 33,
+      "recipe": "recipe-sisig"
+    },
+    {
+      "id": "step-sis-5",
+      "type": "Step",
+      "labelKey": "nodes.step.sis5.short",
+      "nameFullKey": "nodes.step.sis5.full",
+      "duration": 2,
+      "lane": 0,
+      "tStart": 39,
+      "recipe": "recipe-sisig"
+    },
+    {
+      "id": "step-sti-1",
+      "type": "Step",
+      "labelKey": "nodes.step.sti1.short",
+      "nameFullKey": "nodes.step.sti1.full",
+      "duration": 12,
+      "lane": 0,
+      "tStart": 0,
+      "recipe": "recipe-stifado"
+    },
+    {
+      "id": "step-sti-2",
+      "type": "Step",
+      "labelKey": "nodes.step.sti2.short",
+      "nameFullKey": "nodes.step.sti2.full",
+      "duration": 8,
+      "lane": 0,
+      "tStart": 12,
+      "recipe": "recipe-stifado"
+    },
+    {
+      "id": "step-sti-3",
+      "type": "Step",
+      "labelKey": "nodes.step.sti3.short",
+      "nameFullKey": "nodes.step.sti3.full",
+      "duration": 5,
+      "lane": 0,
+      "tStart": 20,
+      "recipe": "recipe-stifado"
+    },
+    {
+      "id": "step-sti-4",
+      "type": "Step",
+      "labelKey": "nodes.step.sti4.short",
+      "nameFullKey": "nodes.step.sti4.full",
+      "duration": 120,
+      "lane": 0,
+      "tStart": 25,
+      "recipe": "recipe-stifado"
+    },
+    {
+      "id": "step-sti-5",
+      "type": "Step",
+      "labelKey": "nodes.step.sti5.short",
+      "nameFullKey": "nodes.step.sti5.full",
+      "duration": 3,
+      "lane": 0,
+      "tStart": 145,
+      "recipe": "recipe-stifado"
+    },
+    {
+      "id": "step-cc-1",
+      "type": "Step",
+      "labelKey": "nodes.step.cc1.short",
+      "nameFullKey": "nodes.step.cc1.full",
+      "duration": 4,
+      "lane": 0,
+      "tStart": 0,
+      "recipe": "recipe-chickpea-curry"
+    },
+    {
+      "id": "step-cc-2",
+      "type": "Step",
+      "labelKey": "nodes.step.cc2.short",
+      "nameFullKey": "nodes.step.cc2.full",
+      "duration": 2,
+      "lane": 0,
+      "tStart": 4,
+      "recipe": "recipe-chickpea-curry"
+    },
+    {
+      "id": "step-cc-3",
+      "type": "Step",
+      "labelKey": "nodes.step.cc3.short",
+      "nameFullKey": "nodes.step.cc3.full",
+      "duration": 4,
+      "lane": 0,
+      "tStart": 6,
+      "recipe": "recipe-chickpea-curry"
+    },
+    {
+      "id": "step-cc-4",
+      "type": "Step",
+      "labelKey": "nodes.step.cc4.short",
+      "nameFullKey": "nodes.step.cc4.full",
+      "duration": 8,
+      "lane": 0,
+      "tStart": 10,
+      "recipe": "recipe-chickpea-curry"
+    },
+    {
+      "id": "step-cc-5",
+      "type": "Step",
+      "labelKey": "nodes.step.cc5.short",
+      "nameFullKey": "nodes.step.cc5.full",
+      "duration": 2,
+      "lane": 0,
+      "tStart": 18,
+      "recipe": "recipe-chickpea-curry"
+    },
+    {
+      "id": "connector-calendar",
+      "type": "Calendar",
+      "labelKey": "nodes.connector.calendar"
+    },
+    {
+      "id": "connector-pantry",
+      "type": "Pantry",
+      "labelKey": "nodes.connector.pantry"
+    },
+    {
+      "id": "connector-shopping",
+      "type": "ShoppingList",
+      "labelKey": "nodes.connector.shopping"
+    },
+    {
+      "id": "connector-budget",
+      "type": "Budget",
+      "labelKey": "nodes.connector.budget"
+    },
+    {
+      "id": "domain-process",
+      "type": "Process",
+      "labelKey": "nodes.process.domain"
+    },
+    {
+      "id": "proc-home-cooking",
+      "type": "Process",
+      "labelKey": "nodes.process.homeCooking"
+    },
+    {
+      "id": "pstep-procure",
+      "type": "ProcessStep",
+      "labelKey": "nodes.processStep.procure"
+    },
+    {
+      "id": "pstep-plan",
+      "type": "ProcessStep",
+      "labelKey": "nodes.processStep.plan"
+    },
+    {
+      "id": "pstep-prep",
+      "type": "ProcessStep",
+      "labelKey": "nodes.processStep.prep"
+    },
+    {
+      "id": "pstep-cook",
+      "type": "ProcessStep",
+      "labelKey": "nodes.processStep.cook"
+    },
+    {
+      "id": "class-recipe",
+      "type": "Class",
+      "labelKey": "nodes.class.recipe"
+    },
+    {
+      "id": "tool-calendar",
+      "type": "Tool",
+      "labelKey": "nodes.tool.calendar",
+      "meta": {
+        "description": "Schedule events"
+      }
+    },
+    {
+      "id": "tool-pantry",
+      "type": "Tool",
+      "labelKey": "nodes.tool.pantry",
+      "meta": {
+        "description": "Pantry inventory"
+      }
+    },
+    {
+      "id": "tool-shopping-list",
+      "type": "Tool",
+      "labelKey": "nodes.tool.shoppingList",
+      "meta": {
+        "description": "Grocery list"
+      }
+    },
+    {
+      "id": "tool-budget",
+      "type": "Tool",
+      "labelKey": "nodes.tool.budget",
+      "meta": {
+        "description": "Weekly budget"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "step-pf-1",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "step-pf-2",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "step-pf-3",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "step-pf-4",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "step-pf-5",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "step-pf-6",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "ing-pasta",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "ing-fennel",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "ing-onion",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "ing-garlic",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "ing-white-wine",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "ing-veg-stock",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "ing-olive-oil",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "ing-parmesan",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "ing-lemon-zest",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "eq-pot",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "eq-saute-pan",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "source-blog",
+      "predicate": "extractedFrom"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "step-bol-1",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "step-bol-2",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "step-bol-3",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "step-bol-4",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "step-bol-5",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "step-bol-6",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "step-bol-7",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "ing-beef-mince",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "ing-carrot",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "ing-celery",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "ing-onion",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "ing-tomato-passata",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "ing-white-wine",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "ing-olive-oil",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "ing-parmesan",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "ing-pasta",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "ing-bay-leaves",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "ing-milk",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "eq-dutch-oven",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "eq-pot",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "eq-pressure",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "source-cookbook",
+      "predicate": "extractedFrom"
+    },
+    {
+      "from": "recipe-caponata",
+      "to": "step-cap-1",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-caponata",
+      "to": "step-cap-2",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-caponata",
+      "to": "step-cap-3",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-caponata",
+      "to": "ing-aubergine",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-caponata",
+      "to": "ing-celery",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-caponata",
+      "to": "ing-tomato",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-caponata",
+      "to": "ing-onion",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-caponata",
+      "to": "ing-vinegar",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-caponata",
+      "to": "ing-olive-oil",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-caponata",
+      "to": "ing-capers",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-caponata",
+      "to": "ing-raisins",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-caponata",
+      "to": "eq-saute-pan",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "recipe-caponata",
+      "to": "source-magazine",
+      "predicate": "extractedFrom"
+    },
+    {
+      "from": "recipe-apfelkuchen",
+      "to": "step-apf-1",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-apfelkuchen",
+      "to": "step-apf-2",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-apfelkuchen",
+      "to": "ing-apple",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-apfelkuchen",
+      "to": "ing-flour",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-apfelkuchen",
+      "to": "ing-butter",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-apfelkuchen",
+      "to": "ing-sugar",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-apfelkuchen",
+      "to": "ing-cinnamon",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-apfelkuchen",
+      "to": "eq-oven",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "recipe-apfelkuchen",
+      "to": "eq-baking-tin",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "recipe-apfelkuchen",
+      "to": "source-handwritten",
+      "predicate": "extractedFrom"
+    },
+    {
+      "from": "recipe-tomatensuppe",
+      "to": "step-ts-1",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-tomatensuppe",
+      "to": "step-ts-2",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-tomatensuppe",
+      "to": "ing-tomato-passata",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-tomatensuppe",
+      "to": "ing-onion",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-tomatensuppe",
+      "to": "ing-garlic",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-tomatensuppe",
+      "to": "ing-veg-stock",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-tomatensuppe",
+      "to": "ing-olive-oil",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-tomatensuppe",
+      "to": "ing-creme-fraiche",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-tomatensuppe",
+      "to": "eq-pot",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "recipe-tomatensuppe",
+      "to": "source-tinned",
+      "predicate": "extractedFrom"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "step-sis-1",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "step-sis-2",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "step-sis-3",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "step-sis-4",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "step-sis-5",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "ing-pork-belly",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "ing-onion",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "ing-garlic",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "ing-soy-sauce",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "ing-calamansi",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "ing-egg",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "ing-chili",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "eq-saute-pan",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "eq-grill",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "source-sisig-youtube",
+      "predicate": "extractedFrom"
+    },
+    {
+      "from": "recipe-stifado",
+      "to": "step-sti-1",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-stifado",
+      "to": "step-sti-2",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-stifado",
+      "to": "step-sti-3",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-stifado",
+      "to": "step-sti-4",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-stifado",
+      "to": "step-sti-5",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-stifado",
+      "to": "ing-beef-shank",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-stifado",
+      "to": "ing-onion",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-stifado",
+      "to": "ing-garlic",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-stifado",
+      "to": "ing-red-wine",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-stifado",
+      "to": "ing-tomato-passata",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-stifado",
+      "to": "ing-bay-leaves",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-stifado",
+      "to": "ing-olive-oil",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-stifado",
+      "to": "eq-dutch-oven",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "recipe-stifado",
+      "to": "source-stifado-cookbook",
+      "predicate": "extractedFrom"
+    },
+    {
+      "from": "recipe-chickpea-curry",
+      "to": "step-cc-1",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-chickpea-curry",
+      "to": "step-cc-2",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-chickpea-curry",
+      "to": "step-cc-3",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-chickpea-curry",
+      "to": "step-cc-4",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-chickpea-curry",
+      "to": "step-cc-5",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "recipe-chickpea-curry",
+      "to": "ing-chickpeas",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-chickpea-curry",
+      "to": "ing-onion",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-chickpea-curry",
+      "to": "ing-garlic",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-chickpea-curry",
+      "to": "ing-tomato",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-chickpea-curry",
+      "to": "ing-coconut-milk",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-chickpea-curry",
+      "to": "ing-curry-spice",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-chickpea-curry",
+      "to": "ing-olive-oil",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "recipe-chickpea-curry",
+      "to": "eq-pot",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "recipe-chickpea-curry",
+      "to": "source-chickpea-blog",
+      "predicate": "extractedFrom"
+    },
+    {
+      "from": "step-bol-1",
+      "to": "ing-carrot",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-bol-1",
+      "to": "ing-celery",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-bol-1",
+      "to": "ing-onion",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-bol-1",
+      "to": "ing-olive-oil",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-bol-1",
+      "to": "ing-butter",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-bol-1",
+      "to": "eq-dutch-oven",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "step-bol-2",
+      "to": "ing-beef-mince",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-bol-2",
+      "to": "eq-dutch-oven",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "step-bol-3",
+      "to": "ing-white-wine",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-bol-3",
+      "to": "eq-dutch-oven",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "step-bol-4",
+      "to": "ing-tomato-passata",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-bol-4",
+      "to": "ing-milk",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-bol-4",
+      "to": "ing-bay-leaves",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-bol-4",
+      "to": "eq-dutch-oven",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "step-bol-5",
+      "to": "eq-dutch-oven",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "step-bol-6",
+      "to": "ing-pasta",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-bol-6",
+      "to": "eq-pot",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "step-bol-7",
+      "to": "ing-parmesan",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-bol-7",
+      "to": "eq-dutch-oven",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "step-pf-1",
+      "to": "ing-fennel",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-pf-2",
+      "to": "ing-fennel",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-pf-2",
+      "to": "ing-onion",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-pf-2",
+      "to": "ing-garlic",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-pf-2",
+      "to": "ing-olive-oil",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-pf-2",
+      "to": "eq-saute-pan",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "step-pf-3",
+      "to": "ing-white-wine",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-pf-4",
+      "to": "ing-veg-stock",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-pf-5",
+      "to": "ing-pasta",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-pf-5",
+      "to": "eq-pot",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "step-pf-6",
+      "to": "ing-parmesan",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-pf-6",
+      "to": "ing-lemon-zest",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-sis-1",
+      "to": "ing-pork-belly",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-sis-1",
+      "to": "eq-grill",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "step-sis-2",
+      "to": "ing-onion",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-sis-2",
+      "to": "ing-garlic",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-sis-2",
+      "to": "ing-chili",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-sis-3",
+      "to": "eq-saute-pan",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "step-sis-3",
+      "to": "ing-soy-sauce",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-sis-3",
+      "to": "ing-calamansi",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-sis-5",
+      "to": "ing-egg",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-sti-1",
+      "to": "ing-beef-shank",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-sti-1",
+      "to": "eq-dutch-oven",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "step-sti-2",
+      "to": "ing-onion",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-sti-2",
+      "to": "ing-garlic",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-sti-3",
+      "to": "ing-red-wine",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-sti-3",
+      "to": "ing-tomato-passata",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-sti-4",
+      "to": "ing-bay-leaves",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-sti-4",
+      "to": "eq-dutch-oven",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "step-cc-1",
+      "to": "ing-onion",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-cc-1",
+      "to": "ing-garlic",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-cc-1",
+      "to": "eq-pot",
+      "predicate": "usesEquipment"
+    },
+    {
+      "from": "step-cc-2",
+      "to": "ing-curry-spice",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-cc-3",
+      "to": "ing-tomato",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-cc-4",
+      "to": "ing-chickpeas",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "step-cc-4",
+      "to": "ing-coconut-milk",
+      "predicate": "usesIngredient"
+    },
+    {
+      "from": "ing-fennel",
+      "to": "ing-celery",
+      "predicate": "canSubstituteFor",
+      "context": "general"
+    },
+    {
+      "from": "ing-celery",
+      "to": "ing-fennel",
+      "predicate": "canSubstituteFor",
+      "context": "general"
+    },
+    {
+      "from": "ing-lentils",
+      "to": "ing-beef-mince",
+      "predicate": "canSubstituteFor",
+      "context": "vegetarian-only"
+    },
+    {
+      "from": "ing-aubergine",
+      "to": "ing-beef-mince",
+      "predicate": "canSubstituteFor",
+      "context": "vegetarian-only"
+    },
+    {
+      "from": "ing-veg-stock",
+      "to": "ing-white-wine",
+      "predicate": "canSubstituteFor",
+      "context": "general"
+    },
+    {
+      "from": "ing-butter",
+      "to": "ing-olive-oil",
+      "predicate": "canSubstituteFor",
+      "context": "general"
+    },
+    {
+      "from": "eq-pressure",
+      "to": "eq-dutch-oven",
+      "predicate": "canSubstituteFor",
+      "context": "general"
+    },
+    {
+      "from": "ing-mushrooms",
+      "to": "ing-beef-shank",
+      "predicate": "canSubstituteFor",
+      "context": "vegetarian-only"
+    },
+    {
+      "from": "ing-jackfruit",
+      "to": "ing-pork-belly",
+      "predicate": "canSubstituteFor",
+      "context": "vegetarian-only"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "sub-bolognese-meat",
+      "predicate": "hasSubstitution"
+    },
+    {
+      "from": "sub-bolognese-meat",
+      "to": "ing-beef-mince",
+      "predicate": "from"
+    },
+    {
+      "from": "sub-bolognese-meat",
+      "to": "ing-lentils",
+      "predicate": "to"
+    },
+    {
+      "from": "sub-bolognese-meat",
+      "to": "dietary-partner-vegetarian",
+      "predicate": "reason"
+    },
+    {
+      "from": "recipe-stifado",
+      "to": "sub-stifado-meat",
+      "predicate": "hasSubstitution"
+    },
+    {
+      "from": "sub-stifado-meat",
+      "to": "ing-beef-shank",
+      "predicate": "from"
+    },
+    {
+      "from": "sub-stifado-meat",
+      "to": "ing-mushrooms",
+      "predicate": "to"
+    },
+    {
+      "from": "sub-stifado-meat",
+      "to": "dietary-partner-vegetarian",
+      "predicate": "reason"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "sub-sisig-meat",
+      "predicate": "hasSubstitution"
+    },
+    {
+      "from": "sub-sisig-meat",
+      "to": "ing-pork-belly",
+      "predicate": "from"
+    },
+    {
+      "from": "sub-sisig-meat",
+      "to": "ing-jackfruit",
+      "predicate": "to"
+    },
+    {
+      "from": "sub-sisig-meat",
+      "to": "dietary-partner-vegetarian",
+      "predicate": "reason"
+    },
+    {
+      "from": "dietary-partner-vegetarian",
+      "to": "recipe-pasta-fennel",
+      "predicate": "governedBy"
+    },
+    {
+      "from": "dietary-partner-vegetarian",
+      "to": "recipe-caponata",
+      "predicate": "governedBy"
+    },
+    {
+      "from": "dietary-partner-vegetarian",
+      "to": "recipe-apfelkuchen",
+      "predicate": "governedBy"
+    },
+    {
+      "from": "dietary-partner-vegetarian",
+      "to": "recipe-tomatensuppe",
+      "predicate": "governedBy"
+    },
+    {
+      "from": "dietary-partner-vegetarian",
+      "to": "recipe-chickpea-curry",
+      "predicate": "governedBy"
+    },
+    {
+      "from": "dietary-partner-vegetarian",
+      "to": "recipe-bolognese",
+      "predicate": "governedBy"
+    },
+    {
+      "from": "dietary-partner-vegetarian",
+      "to": "recipe-stifado",
+      "predicate": "governedBy"
+    },
+    {
+      "from": "dietary-partner-vegetarian",
+      "to": "recipe-sisig",
+      "predicate": "governedBy"
+    },
+    {
+      "from": "proc-home-cooking",
+      "to": "pstep-procure",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "proc-home-cooking",
+      "to": "pstep-plan",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "proc-home-cooking",
+      "to": "pstep-prep",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "proc-home-cooking",
+      "to": "pstep-cook",
+      "predicate": "hasStep"
+    },
+    {
+      "from": "pstep-procure",
+      "to": "tool-pantry",
+      "predicate": "uses"
+    },
+    {
+      "from": "pstep-procure",
+      "to": "tool-shopping-list",
+      "predicate": "uses"
+    },
+    {
+      "from": "pstep-procure",
+      "to": "tool-budget",
+      "predicate": "uses"
+    },
+    {
+      "from": "pstep-plan",
+      "to": "tool-calendar",
+      "predicate": "uses"
+    },
+    {
+      "from": "pstep-plan",
+      "to": "tool-budget",
+      "predicate": "uses"
+    },
+    {
+      "from": "pstep-prep",
+      "to": "tool-calendar",
+      "predicate": "uses"
+    },
+    {
+      "from": "pstep-cook",
+      "to": "class-recipe",
+      "predicate": "uses"
+    },
+    {
+      "from": "proc-home-cooking",
+      "to": "domain-process",
+      "predicate": "isA"
+    },
+    {
+      "from": "class-recipe",
+      "to": "domain-process",
+      "predicate": "isA"
+    },
+    {
+      "from": "recipe-pasta-fennel",
+      "to": "class-recipe",
+      "predicate": "isA"
+    },
+    {
+      "from": "recipe-bolognese",
+      "to": "class-recipe",
+      "predicate": "isA"
+    },
+    {
+      "from": "recipe-caponata",
+      "to": "class-recipe",
+      "predicate": "isA"
+    },
+    {
+      "from": "recipe-apfelkuchen",
+      "to": "class-recipe",
+      "predicate": "isA"
+    },
+    {
+      "from": "recipe-tomatensuppe",
+      "to": "class-recipe",
+      "predicate": "isA"
+    },
+    {
+      "from": "recipe-sisig",
+      "to": "class-recipe",
+      "predicate": "isA"
+    },
+    {
+      "from": "recipe-stifado",
+      "to": "class-recipe",
+      "predicate": "isA"
+    },
+    {
+      "from": "recipe-chickpea-curry",
+      "to": "class-recipe",
+      "predicate": "isA"
+    }
+  ]
+}

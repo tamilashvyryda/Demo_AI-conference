@@ -1,0 +1,1078 @@
+{
+  "id": "a",
+  "title": "vignettes.a.title",
+  "intent": {
+    "detail": "world",
+    "layout": {
+      "kind": "organic"
+    },
+    "visibleNodes": [
+      "source-handwritten",
+      "source-blog",
+      "source-magazine",
+      "source-cookbook",
+      "source-tinned",
+      "source-sisig-youtube",
+      "source-stifado-cookbook",
+      "source-chickpea-blog",
+      "source-pasta-package",
+      "source-olive-oil-bottle",
+      "recipe-pasta-fennel",
+      "recipe-bolognese",
+      "recipe-caponata",
+      "recipe-apfelkuchen",
+      "recipe-tomatensuppe",
+      "recipe-sisig",
+      "recipe-stifado",
+      "recipe-chickpea-curry",
+      "ing-pasta",
+      "ing-fennel",
+      "ing-onion",
+      "ing-garlic",
+      "ing-white-wine",
+      "ing-veg-stock",
+      "ing-olive-oil",
+      "ing-parmesan",
+      "ing-beef-mince",
+      "ing-carrot",
+      "ing-celery",
+      "ing-tomato-passata",
+      "ing-red-wine",
+      "ing-aubergine",
+      "ing-tomato",
+      "ing-vinegar",
+      "ing-apple",
+      "ing-flour",
+      "ing-butter",
+      "ing-sugar",
+      "ing-bay-leaves",
+      "ing-milk",
+      "ing-capers",
+      "ing-raisins",
+      "ing-lemon-zest",
+      "ing-cinnamon",
+      "ing-creme-fraiche",
+      "ing-pork-belly",
+      "ing-soy-sauce",
+      "ing-calamansi",
+      "ing-egg",
+      "ing-chili",
+      "ing-beef-shank",
+      "ing-chickpeas",
+      "ing-coconut-milk",
+      "ing-curry-spice",
+      "eq-pot",
+      "eq-saute-pan",
+      "eq-dutch-oven",
+      "eq-pressure",
+      "eq-oven",
+      "eq-baking-tin",
+      "eq-grill",
+      "step-bol-1",
+      "step-bol-2",
+      "step-bol-3",
+      "step-bol-4",
+      "step-bol-5",
+      "step-bol-6",
+      "step-bol-7",
+      "step-pf-1",
+      "step-pf-2",
+      "step-pf-3",
+      "step-pf-4",
+      "step-pf-5",
+      "step-pf-6",
+      "step-cap-1",
+      "step-cap-2",
+      "step-cap-3",
+      "step-apf-1",
+      "step-apf-2",
+      "step-ts-1",
+      "step-ts-2",
+      "step-sis-1",
+      "step-sis-2",
+      "step-sis-3",
+      "step-sis-4",
+      "step-sis-5",
+      "step-sti-1",
+      "step-sti-2",
+      "step-sti-3",
+      "step-sti-4",
+      "step-sti-5",
+      "step-cc-1",
+      "step-cc-2",
+      "step-cc-3",
+      "step-cc-4",
+      "step-cc-5"
+    ],
+    "visiblePredicates": [],
+    "focalPadding": 80
+  },
+  "beats": [
+    {
+      "id": "scaffold-opener",
+      "ctaKey": "a.cta.scaffoldOpener",
+      "visibleNodes": [
+        "domain-process",
+        "proc-home-cooking",
+        "pstep-procure",
+        "pstep-plan",
+        "pstep-prep",
+        "pstep-cook",
+        "class-recipe"
+      ],
+      "visiblePredicates": [
+        "isA",
+        "hasStep",
+        "uses"
+      ],
+      "worldView": true,
+      "showEdgeLabels": true
+    },
+    {
+      "id": "malzer-show",
+      "ctaKey": "a.cta.extract",
+      "visibleNodes": [],
+      "visiblePredicates": [
+        "extractedFrom"
+      ],
+      "sourceCard": {
+        "sourceId": "source-blog",
+        "chefKey": "a.chefs.blog"
+      },
+      "lintSkip": true
+    },
+    {
+      "id": "malzer-extract",
+      "ctaKey": "a.cta.continue",
+      "visibleNodes": [
+        "source-blog",
+        "recipe-pasta-fennel",
+        "ing-pasta",
+        "ing-fennel",
+        "ing-onion",
+        "ing-garlic",
+        "ing-white-wine",
+        "ing-veg-stock",
+        "ing-olive-oil",
+        "ing-parmesan",
+        "ing-lemon-zest",
+        "eq-pot",
+        "eq-saute-pan",
+        "step-pf-1",
+        "step-pf-2",
+        "step-pf-3",
+        "step-pf-4",
+        "step-pf-5",
+        "step-pf-6"
+      ],
+      "visiblePredicates": [
+        "extractedFrom"
+      ],
+      "lintSkip": true
+    },
+    {
+      "id": "grandma-show",
+      "ctaKey": "a.cta.extract",
+      "visibleNodes": [
+        "source-blog",
+        "recipe-pasta-fennel",
+        "ing-pasta",
+        "ing-fennel",
+        "ing-onion",
+        "ing-garlic",
+        "ing-white-wine",
+        "ing-veg-stock",
+        "ing-olive-oil",
+        "ing-parmesan",
+        "ing-lemon-zest",
+        "eq-pot",
+        "eq-saute-pan",
+        "step-pf-1",
+        "step-pf-2",
+        "step-pf-3",
+        "step-pf-4",
+        "step-pf-5",
+        "step-pf-6"
+      ],
+      "visiblePredicates": [
+        "extractedFrom"
+      ],
+      "sourceCard": {
+        "sourceId": "source-handwritten",
+        "chefKey": "a.chefs.handwritten"
+      },
+      "lintSkip": true
+    },
+    {
+      "id": "grandma-extract",
+      "ctaKey": "a.cta.continue",
+      "visibleNodes": [
+        "source-blog",
+        "recipe-pasta-fennel",
+        "ing-pasta",
+        "ing-fennel",
+        "ing-onion",
+        "ing-garlic",
+        "ing-white-wine",
+        "ing-veg-stock",
+        "ing-olive-oil",
+        "ing-parmesan",
+        "ing-lemon-zest",
+        "eq-pot",
+        "eq-saute-pan",
+        "step-pf-1",
+        "step-pf-2",
+        "step-pf-3",
+        "step-pf-4",
+        "step-pf-5",
+        "step-pf-6",
+        "source-handwritten",
+        "recipe-apfelkuchen",
+        "ing-apple",
+        "ing-flour",
+        "ing-butter",
+        "ing-sugar",
+        "ing-cinnamon",
+        "eq-oven",
+        "eq-baking-tin",
+        "step-apf-1",
+        "step-apf-2"
+      ],
+      "visiblePredicates": [
+        "extractedFrom"
+      ],
+      "lintSkip": true
+    },
+    {
+      "id": "mixed-show",
+      "ctaKey": "a.cta.extract",
+      "visibleNodes": [
+        "source-blog",
+        "recipe-pasta-fennel",
+        "ing-pasta",
+        "ing-fennel",
+        "ing-onion",
+        "ing-garlic",
+        "ing-white-wine",
+        "ing-veg-stock",
+        "ing-olive-oil",
+        "ing-parmesan",
+        "ing-lemon-zest",
+        "eq-pot",
+        "eq-saute-pan",
+        "step-pf-1",
+        "step-pf-2",
+        "step-pf-3",
+        "step-pf-4",
+        "step-pf-5",
+        "step-pf-6",
+        "source-handwritten",
+        "recipe-apfelkuchen",
+        "ing-apple",
+        "ing-flour",
+        "ing-butter",
+        "ing-sugar",
+        "ing-cinnamon",
+        "eq-oven",
+        "eq-baking-tin",
+        "step-apf-1",
+        "step-apf-2"
+      ],
+      "visiblePredicates": [
+        "extractedFrom"
+      ],
+      "sourceCards": [
+        {
+          "sourceId": "source-cookbook",
+          "chefKey": "a.chefs.cookbook"
+        },
+        {
+          "sourceId": "source-magazine",
+          "chefKey": "a.chefs.magazine"
+        },
+        {
+          "sourceId": "source-sisig-youtube",
+          "chefKey": "a.chefs.sisigYoutube"
+        },
+        {
+          "sourceId": "source-stifado-cookbook",
+          "chefKey": "a.chefs.stifadoCookbook"
+        },
+        {
+          "sourceId": "source-chickpea-blog",
+          "chefKey": "a.chefs.chickpeaBlog"
+        }
+      ],
+      "lintSkip": true
+    },
+    {
+      "id": "mixed-extract",
+      "ctaKey": null,
+      "visibleNodes": [
+        "source-blog",
+        "recipe-pasta-fennel",
+        "ing-pasta",
+        "ing-fennel",
+        "ing-onion",
+        "ing-garlic",
+        "ing-white-wine",
+        "ing-veg-stock",
+        "ing-olive-oil",
+        "ing-parmesan",
+        "ing-lemon-zest",
+        "eq-pot",
+        "eq-saute-pan",
+        "step-pf-1",
+        "step-pf-2",
+        "step-pf-3",
+        "step-pf-4",
+        "step-pf-5",
+        "step-pf-6",
+        "source-handwritten",
+        "recipe-apfelkuchen",
+        "ing-apple",
+        "ing-flour",
+        "ing-butter",
+        "ing-sugar",
+        "ing-cinnamon",
+        "eq-oven",
+        "eq-baking-tin",
+        "step-apf-1",
+        "step-apf-2",
+        "source-cookbook",
+        "recipe-bolognese",
+        "ing-beef-mince",
+        "ing-carrot",
+        "ing-celery",
+        "ing-tomato-passata",
+        "ing-red-wine",
+        "ing-bay-leaves",
+        "ing-milk",
+        "eq-dutch-oven",
+        "eq-pressure",
+        "step-bol-1",
+        "step-bol-2",
+        "step-bol-3",
+        "step-bol-4",
+        "step-bol-5",
+        "step-bol-6",
+        "step-bol-7",
+        "source-magazine",
+        "recipe-caponata",
+        "ing-aubergine",
+        "ing-tomato",
+        "ing-vinegar",
+        "ing-capers",
+        "ing-raisins",
+        "step-cap-1",
+        "step-cap-2",
+        "step-cap-3",
+        "source-sisig-youtube",
+        "recipe-sisig",
+        "ing-pork-belly",
+        "ing-soy-sauce",
+        "ing-calamansi",
+        "ing-egg",
+        "ing-chili",
+        "eq-grill",
+        "step-sis-1",
+        "step-sis-2",
+        "step-sis-3",
+        "step-sis-4",
+        "step-sis-5",
+        "source-stifado-cookbook",
+        "recipe-stifado",
+        "ing-beef-shank",
+        "step-sti-1",
+        "step-sti-2",
+        "step-sti-3",
+        "step-sti-4",
+        "step-sti-5",
+        "source-chickpea-blog",
+        "recipe-chickpea-curry",
+        "ing-chickpeas",
+        "ing-coconut-milk",
+        "ing-curry-spice",
+        "step-cc-1",
+        "step-cc-2",
+        "step-cc-3",
+        "step-cc-4",
+        "step-cc-5"
+      ],
+      "visiblePredicates": [
+        "extractedFrom"
+      ],
+      "lintSkip": true
+    }
+  ],
+  "computed": {
+    "positions": {
+      "source-handwritten": {
+        "x": 1644,
+        "y": 1408,
+        "w": 88,
+        "h": 26
+      },
+      "source-blog": {
+        "x": 1207,
+        "y": 894,
+        "w": 88,
+        "h": 26
+      },
+      "source-magazine": {
+        "x": 1268,
+        "y": 1554,
+        "w": 88,
+        "h": 26
+      },
+      "source-cookbook": {
+        "x": 1330,
+        "y": 484,
+        "w": 88,
+        "h": 26
+      },
+      "source-tinned": {
+        "x": 1534,
+        "y": 740,
+        "w": 88,
+        "h": 26
+      },
+      "source-sisig-youtube": {
+        "x": 520,
+        "y": 1149,
+        "w": 88,
+        "h": 26
+      },
+      "source-stifado-cookbook": {
+        "x": 834,
+        "y": 376,
+        "w": 88,
+        "h": 26
+      },
+      "source-chickpea-blog": {
+        "x": 531,
+        "y": 670,
+        "w": 88,
+        "h": 26
+      },
+      "recipe-pasta-fennel": {
+        "x": 1135,
+        "y": 951,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-bolognese": {
+        "x": 1330,
+        "y": 489,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-caponata": {
+        "x": 1290,
+        "y": 1287,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-apfelkuchen": {
+        "x": 1733,
+        "y": 1251,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-tomatensuppe": {
+        "x": 1175,
+        "y": 666,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-sisig": {
+        "x": 441,
+        "y": 1114,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-stifado": {
+        "x": 850,
+        "y": 486,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-chickpea-curry": {
+        "x": 552,
+        "y": 714,
+        "w": 200,
+        "h": 56
+      },
+      "ing-pasta": {
+        "x": 1359,
+        "y": 672,
+        "w": 96,
+        "h": 28
+      },
+      "ing-fennel": {
+        "x": 771,
+        "y": 1078,
+        "w": 96,
+        "h": 28
+      },
+      "ing-onion": {
+        "x": 845,
+        "y": 670,
+        "w": 96,
+        "h": 28
+      },
+      "ing-garlic": {
+        "x": 733,
+        "y": 742,
+        "w": 96,
+        "h": 28
+      },
+      "ing-white-wine": {
+        "x": 1492,
+        "y": 709,
+        "w": 96,
+        "h": 28
+      },
+      "ing-veg-stock": {
+        "x": 1269,
+        "y": 825,
+        "w": 96,
+        "h": 28
+      },
+      "ing-olive-oil": {
+        "x": 976,
+        "y": 651,
+        "w": 96,
+        "h": 28
+      },
+      "ing-parmesan": {
+        "x": 1510,
+        "y": 858,
+        "w": 96,
+        "h": 28
+      },
+      "ing-beef-mince": {
+        "x": 1320,
+        "y": 127,
+        "w": 96,
+        "h": 28
+      },
+      "ing-carrot": {
+        "x": 1511,
+        "y": 451,
+        "w": 96,
+        "h": 28
+      },
+      "ing-celery": {
+        "x": 1671,
+        "y": 1078,
+        "w": 96,
+        "h": 28
+      },
+      "ing-tomato-passata": {
+        "x": 1114,
+        "y": 313,
+        "w": 96,
+        "h": 28
+      },
+      "ing-red-wine": {
+        "x": 693,
+        "y": 250,
+        "w": 96,
+        "h": 28
+      },
+      "ing-aubergine": {
+        "x": 1348,
+        "y": 1462,
+        "w": 96,
+        "h": 28
+      },
+      "ing-tomato": {
+        "x": 669,
+        "y": 857,
+        "w": 96,
+        "h": 28
+      },
+      "ing-vinegar": {
+        "x": 1182,
+        "y": 1436,
+        "w": 96,
+        "h": 28
+      },
+      "ing-apple": {
+        "x": 1762,
+        "y": 1548,
+        "w": 96,
+        "h": 28
+      },
+      "ing-flour": {
+        "x": 1831,
+        "y": 1436,
+        "w": 96,
+        "h": 28
+      },
+      "ing-butter": {
+        "x": 1604,
+        "y": 639,
+        "w": 96,
+        "h": 28
+      },
+      "ing-sugar": {
+        "x": 1699,
+        "y": 1432,
+        "w": 96,
+        "h": 28
+      },
+      "ing-bay-leaves": {
+        "x": 1005,
+        "y": 388,
+        "w": 96,
+        "h": 28
+      },
+      "ing-milk": {
+        "x": 1539,
+        "y": 259,
+        "w": 96,
+        "h": 28
+      },
+      "ing-capers": {
+        "x": 1373,
+        "y": 1591,
+        "w": 96,
+        "h": 28
+      },
+      "ing-raisins": {
+        "x": 1071,
+        "y": 1365,
+        "w": 96,
+        "h": 28
+      },
+      "ing-lemon-zest": {
+        "x": 1451,
+        "y": 1376,
+        "w": 96,
+        "h": 28
+      },
+      "ing-cinnamon": {
+        "x": 1803,
+        "y": 1081,
+        "w": 96,
+        "h": 28
+      },
+      "ing-creme-fraiche": {
+        "x": 1609,
+        "y": 771,
+        "w": 96,
+        "h": 28
+      },
+      "ing-pork-belly": {
+        "x": 219,
+        "y": 1358,
+        "w": 96,
+        "h": 28
+      },
+      "ing-soy-sauce": {
+        "x": 321,
+        "y": 1254,
+        "w": 96,
+        "h": 28
+      },
+      "ing-calamansi": {
+        "x": 445,
+        "y": 1298,
+        "w": 96,
+        "h": 28
+      },
+      "ing-egg": {
+        "x": 465,
+        "y": 1436,
+        "w": 96,
+        "h": 28
+      },
+      "ing-chili": {
+        "x": 505,
+        "y": 892,
+        "w": 96,
+        "h": 28
+      },
+      "ing-beef-shank": {
+        "x": 561,
+        "y": 252,
+        "w": 96,
+        "h": 28
+      },
+      "ing-chickpeas": {
+        "x": 220,
+        "y": 630,
+        "w": 96,
+        "h": 28
+      },
+      "ing-coconut-milk": {
+        "x": 398,
+        "y": 814,
+        "w": 96,
+        "h": 28
+      },
+      "ing-curry-spice": {
+        "x": 423,
+        "y": 478,
+        "w": 96,
+        "h": 28
+      },
+      "eq-pot": {
+        "x": 1042,
+        "y": 525,
+        "w": 116,
+        "h": 28
+      },
+      "eq-saute-pan": {
+        "x": 948,
+        "y": 1038,
+        "w": 116,
+        "h": 28
+      },
+      "eq-dutch-oven": {
+        "x": 1196,
+        "y": 197,
+        "w": 116,
+        "h": 28
+      },
+      "eq-pressure": {
+        "x": 1627,
+        "y": 370,
+        "w": 116,
+        "h": 28
+      },
+      "eq-oven": {
+        "x": 1914,
+        "y": 1168,
+        "w": 116,
+        "h": 28
+      },
+      "eq-baking-tin": {
+        "x": 1914,
+        "y": 1320,
+        "w": 116,
+        "h": 28
+      },
+      "eq-grill": {
+        "x": 183,
+        "y": 1220,
+        "w": 116,
+        "h": 28
+      },
+      "step-bol-1": {
+        "x": 1155,
+        "y": 442,
+        "w": 92,
+        "h": 22
+      },
+      "step-bol-2": {
+        "x": 1443,
+        "y": 170,
+        "w": 92,
+        "h": 22
+      },
+      "step-bol-3": {
+        "x": 1626,
+        "y": 511,
+        "w": 92,
+        "h": 22
+      },
+      "step-bol-4": {
+        "x": 1243,
+        "y": 329,
+        "w": 92,
+        "h": 22
+      },
+      "step-bol-5": {
+        "x": 1347,
+        "y": 254,
+        "w": 92,
+        "h": 22
+      },
+      "step-bol-6": {
+        "x": 1488,
+        "y": 580,
+        "w": 92,
+        "h": 22
+      },
+      "step-bol-7": {
+        "x": 1439,
+        "y": 343,
+        "w": 92,
+        "h": 22
+      },
+      "step-pf-1": {
+        "x": 1246,
+        "y": 1110,
+        "w": 92,
+        "h": 22
+      },
+      "step-pf-2": {
+        "x": 850,
+        "y": 800,
+        "w": 92,
+        "h": 22
+      },
+      "step-pf-3": {
+        "x": 1396,
+        "y": 796,
+        "w": 92,
+        "h": 22
+      },
+      "step-pf-4": {
+        "x": 1558,
+        "y": 1302,
+        "w": 92,
+        "h": 22
+      },
+      "step-pf-5": {
+        "x": 1613,
+        "y": 937,
+        "w": 92,
+        "h": 22
+      },
+      "step-pf-6": {
+        "x": 1541,
+        "y": 1043,
+        "w": 92,
+        "h": 22
+      },
+      "step-cap-1": {
+        "x": 1250,
+        "y": 1547,
+        "w": 92,
+        "h": 22
+      },
+      "step-cap-2": {
+        "x": 1326,
+        "y": 1712,
+        "w": 92,
+        "h": 22
+      },
+      "step-cap-3": {
+        "x": 1206,
+        "y": 1667,
+        "w": 92,
+        "h": 22
+      },
+      "step-apf-1": {
+        "x": 1569,
+        "y": 1430,
+        "w": 92,
+        "h": 22
+      },
+      "step-apf-2": {
+        "x": 1630,
+        "y": 1542,
+        "w": 92,
+        "h": 22
+      },
+      "step-ts-1": {
+        "x": 1710,
+        "y": 853,
+        "w": 92,
+        "h": 22
+      },
+      "step-ts-2": {
+        "x": 1718,
+        "y": 700,
+        "w": 92,
+        "h": 22
+      },
+      "step-sis-1": {
+        "x": 347,
+        "y": 1382,
+        "w": 92,
+        "h": 22
+      },
+      "step-sis-2": {
+        "x": 940,
+        "y": 898,
+        "w": 92,
+        "h": 22
+      },
+      "step-sis-3": {
+        "x": 564,
+        "y": 1352,
+        "w": 92,
+        "h": 22
+      },
+      "step-sis-4": {
+        "x": 259,
+        "y": 1103,
+        "w": 92,
+        "h": 22
+      },
+      "step-sis-5": {
+        "x": 588,
+        "y": 1477,
+        "w": 92,
+        "h": 22
+      },
+      "step-sti-1": {
+        "x": 702,
+        "y": 379,
+        "w": 92,
+        "h": 22
+      },
+      "step-sti-2": {
+        "x": 659,
+        "y": 500,
+        "w": 92,
+        "h": 22
+      },
+      "step-sti-3": {
+        "x": 809,
+        "y": 309,
+        "w": 92,
+        "h": 22
+      },
+      "step-sti-4": {
+        "x": 934,
+        "y": 279,
+        "w": 92,
+        "h": 22
+      },
+      "step-sti-5": {
+        "x": 736,
+        "y": 127,
+        "w": 92,
+        "h": 22
+      },
+      "step-cc-1": {
+        "x": 719,
+        "y": 613,
+        "w": 92,
+        "h": 22
+      },
+      "step-cc-2": {
+        "x": 302,
+        "y": 530,
+        "w": 92,
+        "h": 22
+      },
+      "step-cc-3": {
+        "x": 268,
+        "y": 823,
+        "w": 92,
+        "h": 22
+      },
+      "step-cc-4": {
+        "x": 325,
+        "y": 707,
+        "w": 92,
+        "h": 22
+      },
+      "step-cc-5": {
+        "x": 404,
+        "y": 607,
+        "w": 92,
+        "h": 22
+      },
+      "domain-process": {
+        "x": 1371,
+        "y": 978,
+        "w": 200,
+        "h": 56
+      },
+      "proc-home-cooking": {
+        "x": 1071,
+        "y": 1178,
+        "w": 200,
+        "h": 56
+      },
+      "pstep-procure": {
+        "x": 671,
+        "y": 1178,
+        "w": 160,
+        "h": 44
+      },
+      "pstep-plan": {
+        "x": 724,
+        "y": 1378,
+        "w": 160,
+        "h": 44
+      },
+      "pstep-prep": {
+        "x": 871,
+        "y": 1524,
+        "w": 160,
+        "h": 44
+      },
+      "pstep-cook": {
+        "x": 1071,
+        "y": 1578,
+        "w": 160,
+        "h": 44
+      },
+      "class-recipe": {
+        "x": 1471,
+        "y": 1178,
+        "w": 140,
+        "h": 40
+      }
+    },
+    "cameras": {
+      "default": {
+        "viewBox": "45 33 2007 1770"
+      },
+      "scaffold-opener": {
+        "viewBox": "511 870 1110 810"
+      },
+      "malzer-show": {
+        "viewBox": "775 731 720 440"
+      },
+      "malzer-extract": {
+        "viewBox": "605 431 1134 1039"
+      },
+      "grandma-show": {
+        "viewBox": "1373 1031 720 440"
+      },
+      "grandma-extract": {
+        "viewBox": "605 431 1447 1211"
+      },
+      "mixed-show": {
+        "viewBox": "286 157 1278 1616"
+      },
+      "mixed-extract": {
+        "viewBox": "45 33 2007 1770"
+      }
+    },
+    "sourceCardPositions": {
+      "malzer-show": {
+        "x": 1135,
+        "y": 951
+      },
+      "grandma-show": {
+        "x": 1733,
+        "y": 1251
+      }
+    },
+    "sourceCardPositionsMulti": {
+      "mixed-show": {
+        "source-cookbook": {
+          "x": 1330,
+          "y": 484
+        },
+        "source-magazine": {
+          "x": 1268,
+          "y": 1554
+        },
+        "source-sisig-youtube": {
+          "x": 520,
+          "y": 1149
+        },
+        "source-stifado-cookbook": {
+          "x": 834,
+          "y": 376
+        },
+        "source-chickpea-blog": {
+          "x": 531,
+          "y": 670
+        }
+      }
+    }
+  }
+}

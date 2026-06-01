@@ -1,0 +1,102 @@
+/* tokens.css -- the single source of truth for visuals.
+   In the real build this lives at src/styles/tokens.css. Here it backs
+   the mockup so the global theme switch is real, editable, and visible
+   on flip. Same custom-property vocabulary in both dark and light blocks. */
+
+/* ---- DARK theme (default for stage) ---- */
+:root,
+[data-theme="dark"] {
+  /* surfaces */
+  --bg-1: #0F1419;
+  --bg-2: #161B22;
+  --bg-3: #1F262E;
+  --bg-elev: #262E38;
+
+  /* text */
+  --text-1: #F2F3F5;
+  --text-2: #B8C0CC;
+  --text-dim: #6B7380;
+
+  /* accent */
+  --accent: #FF6900;
+  --accent-dim: #B34900;
+
+  /* node-type palette */
+  --node-recipe:     #5B9BFF;
+  --node-step:       #FFB94A;
+  --node-ingredient: #5BD9A5;
+  --node-equipment:  #9BA3B0;
+  --node-rule:       #C285F0;
+  --node-source:     #FF6FBE;
+
+  /* edges -- raised to project-safe contrast */
+  --edge-faint:   #6B7380;
+  --edge-default: #9BA3B0;
+  --edge-strong:  var(--accent);
+
+  /* state */
+  --status-ok:   #5BD9A5;
+  --status-warn: #FF5B5B;
+  --status-par:  #5BD9A5;
+}
+
+/* ---- LIGHT theme (global flip via data-theme="light") ---- */
+[data-theme="light"] {
+  --bg-1: #F4EFE6;
+  --bg-2: #E8E2D5;
+  --bg-3: #DCD5C6;
+  --bg-elev: #D0C9B8;
+
+  --text-1: #14140F;
+  --text-2: #3D3D33;
+  --text-dim: #7A7869;
+
+  --accent: #C13C18;
+  --accent-dim: #9B2F12;
+
+  --node-recipe:     #2C5AA6;
+  --node-step:       #A56A1F;
+  --node-ingredient: #1F8B5C;
+  --node-equipment:  #595E68;
+  --node-rule:       #7C3FB5;
+  --node-source:     #B0306E;
+
+  --edge-faint:   #7A7869;
+  --edge-default: #595542;
+  --edge-strong:  var(--accent);
+
+  --status-ok:   #1F8B5C;
+  --status-warn: #C13C18;
+  --status-par:  #1F8B5C;
+}
+
+/* ---- shared tokens (theme-agnostic) ---- */
+:root {
+  --font-body: "Roboto", system-ui, sans-serif;
+  --font-mono: "Roboto Mono", ui-monospace, monospace;
+
+  --text-xs:      11px;
+  --text-sm:      13px;
+  --text-base:    14px;
+  --text-md:      16px;
+  --text-lg:      20px;
+  --text-xl:      28px;
+  --text-2xl:     44px;
+  --text-display: 72px;
+
+  --s1: 4px; --s2: 8px; --s3: 12px;
+  --s4: 16px; --s5: 24px; --s6: 32px;
+  --s7: 48px; --s8: 64px;
+
+  --r-card: 12px;
+  --r-pill: 999px;
+
+  --stroke-1: 1.5px;
+  --stroke-2: 2px;
+  --stroke-3: 3px;
+
+  --ease:     cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 180ms;
+  --dur-base: 320ms;
+  --dur-slow: 560ms;
+}

@@ -1,0 +1,1011 @@
+{
+  "id": "c",
+  "title": "vignettes.c.title",
+  "intent": {
+    "detail": "subgraph",
+    "layout": {
+      "kind": "process",
+      "anchor": "recipe-bolognese"
+    },
+    "visibleNodes": [
+      "step-bol-1",
+      "step-bol-2",
+      "step-bol-3",
+      "step-bol-4",
+      "step-bol-5",
+      "step-bol-6",
+      "step-bol-7"
+    ],
+    "visiblePredicates": [],
+    "focalPadding": 80
+  },
+  "beats": [
+    {
+      "id": "world-opener",
+      "ctaKey": "c.cta.suggestChanges",
+      "visibleNodes": null,
+      "hideNodes": [
+        "source-handwritten",
+        "source-blog",
+        "source-magazine",
+        "source-cookbook",
+        "source-tinned",
+        "source-sisig-youtube",
+        "source-stifado-cookbook",
+        "source-chickpea-blog",
+        "source-pasta-package",
+        "source-olive-oil-bottle"
+      ],
+      "worldView": true,
+      "noNodeRearrange": true,
+      "focalCluster": [
+        "recipe-bolognese",
+        "step-bol-1",
+        "step-bol-2",
+        "step-bol-3",
+        "step-bol-4",
+        "step-bol-5",
+        "step-bol-6",
+        "step-bol-7"
+      ]
+    },
+    {
+      "id": "process-original",
+      "ctaKey": "c.cta.shaveTime",
+      "visibleNodes": [
+        "step-bol-1",
+        "step-bol-2",
+        "step-bol-3",
+        "step-bol-4",
+        "step-bol-5",
+        "step-bol-6",
+        "step-bol-7",
+        "ing-beef-mince",
+        "ing-carrot",
+        "ing-celery",
+        "ing-onion",
+        "ing-white-wine",
+        "ing-tomato-passata",
+        "ing-bay-leaves",
+        "ing-milk",
+        "ing-pasta",
+        "ing-parmesan",
+        "eq-dutch-oven",
+        "eq-pot"
+      ],
+      "visiblePredicates": [
+        "usesIngredient",
+        "usesEquipment"
+      ]
+    },
+    {
+      "id": "process-optimised",
+      "ctaKey": "c.cta.showImpact",
+      "visibleNodes": [
+        "step-bol-1",
+        "step-bol-2",
+        "step-bol-3",
+        "step-bol-4",
+        "step-bol-5",
+        "step-bol-6",
+        "step-bol-7",
+        "ing-beef-mince",
+        "ing-carrot",
+        "ing-celery",
+        "ing-onion",
+        "ing-white-wine",
+        "ing-tomato-passata",
+        "ing-bay-leaves",
+        "ing-milk",
+        "ing-pasta",
+        "ing-parmesan",
+        "eq-pressure",
+        "eq-pot",
+        "eq-dutch-oven"
+      ],
+      "visiblePredicates": [
+        "usesIngredient",
+        "usesEquipment"
+      ],
+      "stepOverrides": {
+        "step-bol-5": {
+          "duration": 25,
+          "equipment": "eq-pressure",
+          "state": "substitute"
+        },
+        "step-bol-6": {
+          "lane": 1,
+          "tStart": 36,
+          "state": "parallelise"
+        },
+        "step-bol-7": {
+          "state": "skip"
+        }
+      },
+      "dockKeys": [
+        "c.dockHeader",
+        "c.moves.substitute",
+        "c.moves.parallelise",
+        "c.moves.skip"
+      ]
+    },
+    {
+      "id": "impact",
+      "ctaKey": null,
+      "visibleNodes": [
+        "step-bol-1",
+        "step-bol-2",
+        "step-bol-3",
+        "step-bol-4",
+        "step-bol-5",
+        "step-bol-6",
+        "step-bol-7",
+        "ing-beef-mince",
+        "ing-carrot",
+        "ing-celery",
+        "ing-onion",
+        "ing-white-wine",
+        "ing-tomato-passata",
+        "ing-bay-leaves",
+        "ing-milk",
+        "ing-pasta",
+        "ing-parmesan",
+        "eq-pressure",
+        "eq-pot",
+        "eq-dutch-oven"
+      ],
+      "visiblePredicates": [
+        "usesIngredient",
+        "usesEquipment"
+      ],
+      "splitScreen": true,
+      "stepOverrides": {
+        "step-bol-5": {
+          "duration": 25,
+          "equipment": "eq-pressure",
+          "state": "substitute"
+        },
+        "step-bol-6": {
+          "lane": 1,
+          "tStart": 36,
+          "state": "parallelise"
+        },
+        "step-bol-7": {
+          "state": "skip"
+        }
+      },
+      "dockKeys": [
+        "c.impact.summary"
+      ]
+    }
+  ],
+  "computed": {
+    "positions": {
+      "step-bol-1": {
+        "x": 153,
+        "y": 540,
+        "w": 126,
+        "h": 120
+      },
+      "step-bol-2": {
+        "x": 302,
+        "y": 540,
+        "w": 117,
+        "h": 120
+      },
+      "step-bol-3": {
+        "x": 435,
+        "y": 540,
+        "w": 94,
+        "h": 120
+      },
+      "step-bol-4": {
+        "x": 555,
+        "y": 540,
+        "w": 89,
+        "h": 120
+      },
+      "step-bol-5": {
+        "x": 941,
+        "y": 540,
+        "w": 628,
+        "h": 120
+      },
+      "step-bol-6": {
+        "x": 1351,
+        "y": 540,
+        "w": 135,
+        "h": 120
+      },
+      "step-bol-7": {
+        "x": 1493,
+        "y": 540,
+        "w": 94,
+        "h": 120
+      },
+      "ing-carrot": {
+        "x": 153,
+        "y": 703,
+        "w": 84,
+        "h": 26
+      },
+      "ing-celery": {
+        "x": 153,
+        "y": 745,
+        "w": 84,
+        "h": 26
+      },
+      "ing-onion": {
+        "x": 153,
+        "y": 787,
+        "w": 84,
+        "h": 26
+      },
+      "eq-dutch-oven": {
+        "x": 153,
+        "y": 829,
+        "w": 84,
+        "h": 26
+      },
+      "ing-beef-mince": {
+        "x": 302,
+        "y": 703,
+        "w": 84,
+        "h": 26
+      },
+      "ing-white-wine": {
+        "x": 435,
+        "y": 703,
+        "w": 84,
+        "h": 26
+      },
+      "ing-tomato-passata": {
+        "x": 555,
+        "y": 703,
+        "w": 84,
+        "h": 26
+      },
+      "ing-milk": {
+        "x": 555,
+        "y": 745,
+        "w": 84,
+        "h": 26
+      },
+      "ing-bay-leaves": {
+        "x": 555,
+        "y": 787,
+        "w": 84,
+        "h": 26
+      },
+      "ing-pasta": {
+        "x": 1351,
+        "y": 703,
+        "w": 84,
+        "h": 26
+      },
+      "eq-pot": {
+        "x": 1351,
+        "y": 745,
+        "w": 84,
+        "h": 26
+      },
+      "ing-parmesan": {
+        "x": 1493,
+        "y": 703,
+        "w": 84,
+        "h": 26
+      },
+      "eq-pressure": {
+        "x": 130,
+        "y": 794,
+        "w": 84,
+        "h": 26
+      }
+    },
+    "cameras": {
+      "default": {
+        "viewBox": "8 110 1612 812"
+      },
+      "process-original": {
+        "viewBox": "10 110 1610 812"
+      },
+      "process-optimised": {
+        "viewBox": "8 42 1720 880"
+      },
+      "impact": {
+        "viewBox": "10 4 1610 1086"
+      },
+      "world-opener": {
+        "viewBox": "1029 79 723 592"
+      }
+    },
+    "beatPositions": {
+      "process-optimised": {
+        "step-bol-1": {
+          "x": 228,
+          "y": 540,
+          "w": 275,
+          "h": 120
+        },
+        "step-bol-2": {
+          "x": 512,
+          "y": 540,
+          "w": 236,
+          "h": 120
+        },
+        "step-bol-3": {
+          "x": 727,
+          "y": 540,
+          "w": 139,
+          "h": 120
+        },
+        "step-bol-4": {
+          "x": 884,
+          "y": 540,
+          "w": 119,
+          "h": 120
+        },
+        "step-bol-5": {
+          "x": 1256,
+          "y": 540,
+          "w": 569,
+          "h": 120
+        },
+        "step-bol-7": {
+          "x": 1608,
+          "y": 540,
+          "w": 80,
+          "h": 120
+        },
+        "step-bol-6": {
+          "x": 1383,
+          "y": 340,
+          "w": 315,
+          "h": 120
+        }
+      },
+      "impact": {
+        "step-bol-1": {
+          "x": 228,
+          "y": 540,
+          "w": 275,
+          "h": 120
+        },
+        "step-bol-2": {
+          "x": 512,
+          "y": 540,
+          "w": 236,
+          "h": 120
+        },
+        "step-bol-3": {
+          "x": 727,
+          "y": 540,
+          "w": 139,
+          "h": 120
+        },
+        "step-bol-4": {
+          "x": 884,
+          "y": 540,
+          "w": 119,
+          "h": 120
+        },
+        "step-bol-5": {
+          "x": 1256,
+          "y": 540,
+          "w": 569,
+          "h": 120
+        },
+        "step-bol-7": {
+          "x": 1608,
+          "y": 540,
+          "w": 80,
+          "h": 120
+        },
+        "step-bol-6": {
+          "x": 1383,
+          "y": 340,
+          "w": 315,
+          "h": 120
+        }
+      }
+    },
+    "timeAxis": {
+      "default": {
+        "ticks": [
+          {
+            "minute": 0,
+            "x": 90
+          },
+          {
+            "minute": 30,
+            "x": 664
+          },
+          {
+            "minute": 60,
+            "x": 821
+          },
+          {
+            "minute": 90,
+            "x": 978
+          },
+          {
+            "minute": 120,
+            "x": 1135
+          },
+          {
+            "minute": 150,
+            "x": 1362
+          },
+          {
+            "minute": 158,
+            "x": 1540.0000000000002
+          }
+        ],
+        "totalMinutes": 158,
+        "endX": 1540.0000000000002,
+        "axisY": 252
+      },
+      "process-optimised": {
+        "ticks": [
+          {
+            "minute": 0,
+            "x": 90
+          },
+          {
+            "minute": 30,
+            "x": 1131
+          },
+          {
+            "minute": 48,
+            "x": 1540
+          }
+        ],
+        "totalMinutes": 48,
+        "endX": 1540,
+        "axisY": 252
+      },
+      "impact": {
+        "ticks": [
+          {
+            "minute": 0,
+            "x": 90
+          },
+          {
+            "minute": 30,
+            "x": 1131
+          },
+          {
+            "minute": 48,
+            "x": 1540
+          }
+        ],
+        "totalMinutes": 48,
+        "endX": 1540,
+        "axisY": 252
+      }
+    },
+    "zoomTargets": {
+      "world-opener": {
+        "viewBox": "1029 79 723 592"
+      }
+    },
+    "splitScreen": {
+      "impact": {
+        "top": {
+          "step-bol-1__top": {
+            "x": 153,
+            "y": 270,
+            "w": 126,
+            "h": 120
+          },
+          "step-bol-2__top": {
+            "x": 302,
+            "y": 270,
+            "w": 117,
+            "h": 120
+          },
+          "step-bol-3__top": {
+            "x": 435,
+            "y": 270,
+            "w": 94,
+            "h": 120
+          },
+          "step-bol-4__top": {
+            "x": 555,
+            "y": 270,
+            "w": 89,
+            "h": 120
+          },
+          "step-bol-5__top": {
+            "x": 941,
+            "y": 270,
+            "w": 628,
+            "h": 120
+          },
+          "step-bol-6__top": {
+            "x": 1351,
+            "y": 270,
+            "w": 135,
+            "h": 120
+          },
+          "step-bol-7__top": {
+            "x": 1493,
+            "y": 270,
+            "w": 94,
+            "h": 120
+          }
+        },
+        "bottom": {
+          "step-bol-1__bottom": {
+            "x": 153,
+            "y": 810,
+            "w": 126,
+            "h": 120
+          },
+          "step-bol-2__bottom": {
+            "x": 302,
+            "y": 810,
+            "w": 117,
+            "h": 120
+          },
+          "step-bol-3__bottom": {
+            "x": 435,
+            "y": 810,
+            "w": 94,
+            "h": 120
+          },
+          "step-bol-4__bottom": {
+            "x": 555,
+            "y": 810,
+            "w": 89,
+            "h": 120
+          },
+          "step-bol-5__bottom": {
+            "x": 724,
+            "y": 810,
+            "w": 194,
+            "h": 120
+          },
+          "step-bol-6__bottom": {
+            "x": 754,
+            "y": 530,
+            "w": 135,
+            "h": 120
+          }
+        }
+      }
+    },
+    "splitScreenAxes": {
+      "impact": {
+        "top": {
+          "ticks": [
+            {
+              "minute": 0,
+              "x": 90
+            },
+            {
+              "minute": 30,
+              "x": 664
+            },
+            {
+              "minute": 60,
+              "x": 821
+            },
+            {
+              "minute": 90,
+              "x": 978
+            },
+            {
+              "minute": 120,
+              "x": 1135
+            },
+            {
+              "minute": 150,
+              "x": 1362
+            },
+            {
+              "minute": 158,
+              "x": 1540.0000000000002
+            }
+          ],
+          "totalMinutes": 158,
+          "endX": 1540.0000000000002,
+          "axisY": 150
+        }
+      }
+    },
+    "chipInstances": {
+      "default": [
+        {
+          "stepId": "step-bol-1",
+          "nodeId": "ing-carrot",
+          "x": 153,
+          "y": 703,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-1",
+          "nodeId": "ing-celery",
+          "x": 153,
+          "y": 745,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-1",
+          "nodeId": "ing-onion",
+          "x": 153,
+          "y": 787,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-1",
+          "nodeId": "eq-dutch-oven",
+          "x": 153,
+          "y": 829,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-2",
+          "nodeId": "ing-beef-mince",
+          "x": 302,
+          "y": 703,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-2",
+          "nodeId": "eq-dutch-oven",
+          "x": 302,
+          "y": 745,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-3",
+          "nodeId": "ing-white-wine",
+          "x": 435,
+          "y": 703,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-3",
+          "nodeId": "eq-dutch-oven",
+          "x": 435,
+          "y": 745,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-4",
+          "nodeId": "ing-tomato-passata",
+          "x": 555,
+          "y": 703,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-4",
+          "nodeId": "ing-milk",
+          "x": 555,
+          "y": 745,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-4",
+          "nodeId": "ing-bay-leaves",
+          "x": 555,
+          "y": 787,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-4",
+          "nodeId": "eq-dutch-oven",
+          "x": 555,
+          "y": 829,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-5",
+          "nodeId": "eq-dutch-oven",
+          "x": 941,
+          "y": 703,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-6",
+          "nodeId": "ing-pasta",
+          "x": 1351,
+          "y": 703,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-6",
+          "nodeId": "eq-pot",
+          "x": 1351,
+          "y": 745,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-7",
+          "nodeId": "ing-parmesan",
+          "x": 1493,
+          "y": 703,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-7",
+          "nodeId": "eq-dutch-oven",
+          "x": 1493,
+          "y": 745,
+          "w": 84,
+          "h": 26
+        }
+      ],
+      "process-optimised": [
+        {
+          "stepId": "step-bol-1",
+          "nodeId": "ing-carrot",
+          "x": 228,
+          "y": 703,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-1",
+          "nodeId": "ing-celery",
+          "x": 228,
+          "y": 745,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-1",
+          "nodeId": "ing-onion",
+          "x": 228,
+          "y": 787,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-1",
+          "nodeId": "eq-dutch-oven",
+          "x": 228,
+          "y": 829,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-2",
+          "nodeId": "ing-beef-mince",
+          "x": 512,
+          "y": 703,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-2",
+          "nodeId": "eq-dutch-oven",
+          "x": 512,
+          "y": 745,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-3",
+          "nodeId": "ing-white-wine",
+          "x": 727,
+          "y": 703,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-3",
+          "nodeId": "eq-dutch-oven",
+          "x": 727,
+          "y": 745,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-4",
+          "nodeId": "ing-tomato-passata",
+          "x": 884,
+          "y": 703,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-4",
+          "nodeId": "ing-milk",
+          "x": 884,
+          "y": 745,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-4",
+          "nodeId": "ing-bay-leaves",
+          "x": 884,
+          "y": 787,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-4",
+          "nodeId": "eq-dutch-oven",
+          "x": 884,
+          "y": 829,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-5",
+          "nodeId": "eq-pressure",
+          "x": 1256,
+          "y": 703,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-5",
+          "nodeId": "eq-dutch-oven",
+          "x": 1256,
+          "y": 745,
+          "w": 84,
+          "h": 26,
+          "dimmed": true
+        },
+        {
+          "stepId": "step-bol-6",
+          "nodeId": "ing-pasta",
+          "x": 1383,
+          "y": 177,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-6",
+          "nodeId": "eq-pot",
+          "x": 1383,
+          "y": 135,
+          "w": 84,
+          "h": 26
+        }
+      ],
+      "impact": [
+        {
+          "stepId": "step-bol-1__bottom",
+          "nodeId": "ing-carrot",
+          "x": 153,
+          "y": 647,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-1__bottom",
+          "nodeId": "ing-celery",
+          "x": 153,
+          "y": 605,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-1__bottom",
+          "nodeId": "ing-onion",
+          "x": 153,
+          "y": 563,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-1__bottom",
+          "nodeId": "eq-dutch-oven",
+          "x": 153,
+          "y": 521,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-2__bottom",
+          "nodeId": "ing-beef-mince",
+          "x": 302,
+          "y": 647,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-2__bottom",
+          "nodeId": "eq-dutch-oven",
+          "x": 302,
+          "y": 605,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-3__bottom",
+          "nodeId": "ing-white-wine",
+          "x": 435,
+          "y": 647,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-3__bottom",
+          "nodeId": "eq-dutch-oven",
+          "x": 435,
+          "y": 605,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-4__bottom",
+          "nodeId": "ing-tomato-passata",
+          "x": 555,
+          "y": 647,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-4__bottom",
+          "nodeId": "ing-milk",
+          "x": 555,
+          "y": 605,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-4__bottom",
+          "nodeId": "ing-bay-leaves",
+          "x": 555,
+          "y": 563,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-4__bottom",
+          "nodeId": "eq-dutch-oven",
+          "x": 555,
+          "y": 521,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-5__bottom",
+          "nodeId": "eq-pressure",
+          "x": 724,
+          "y": 647,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-6__bottom",
+          "nodeId": "ing-pasta",
+          "x": 899.5,
+          "y": 693,
+          "w": 84,
+          "h": 26
+        },
+        {
+          "stepId": "step-bol-6__bottom",
+          "nodeId": "eq-pot",
+          "x": 899.5,
+          "y": 735,
+          "w": 84,
+          "h": 26
+        }
+      ]
+    }
+  }
+}

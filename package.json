@@ -1,0 +1,36 @@
+{
+  "name": "kg-masterclass-demo",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Live-driven knowledge-graph masterclass demo (cooking domain).",
+  "scripts": {
+    "dev": "vite",
+    "preview": "vite preview",
+    "layout:world": "node scripts/layout-world.mjs",
+    "layout:scenes": "node scripts/layout-scenes.mjs",
+    "lint:layout": "node scripts/layout-lint.mjs",
+    "lint:sources": "node scripts/source-lints.mjs",
+    "lint": "npm run lint:sources && npm run lint:layout",
+    "build": "npm run layout:scenes && npm run lint && vite build",
+    "capture": "node scripts/capture-pngs.mjs"
+  },
+  "dependencies": {
+    "@fontsource/roboto": "^5.1.0",
+    "@fontsource/roboto-mono": "^5.1.0",
+    "framer-motion": "^11.11.17",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "d3-force": "^3.0.0",
+    "d3-random": "^3.0.1",
+    "playwright": "^1.49.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vite-plugin-singlefile": "^2.1.0"
+  }
+}

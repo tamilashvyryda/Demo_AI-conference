@@ -1,0 +1,285 @@
+{
+  "id": "e",
+  "title": "vignettes.e.title",
+  "intent": {
+    "detail": "subgraph",
+    "layout": {
+      "kind": "organic"
+    },
+    "visibleNodes": [
+      "recipe-pasta-fennel",
+      "recipe-bolognese",
+      "recipe-caponata",
+      "recipe-apfelkuchen",
+      "recipe-tomatensuppe",
+      "dietary-partner-vegetarian",
+      "tool-calendar",
+      "tool-pantry",
+      "tool-shopping-list",
+      "tool-budget",
+      "pstep-procure",
+      "pstep-plan",
+      "pstep-prep",
+      "pstep-cook"
+    ],
+    "visiblePredicates": [
+      "governedBy",
+      "uses"
+    ],
+    "focalPadding": 60
+  },
+  "computed": {
+    "positions": {
+      "recipe-pasta-fennel": {
+        "x": 1135,
+        "y": 951,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-bolognese": {
+        "x": 1330,
+        "y": 489,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-caponata": {
+        "x": 1290,
+        "y": 1287,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-apfelkuchen": {
+        "x": 1733,
+        "y": 1251,
+        "w": 200,
+        "h": 56
+      },
+      "recipe-tomatensuppe": {
+        "x": 1175,
+        "y": 666,
+        "w": 200,
+        "h": 56
+      },
+      "dietary-partner-vegetarian": {
+        "x": 1006,
+        "y": 805,
+        "w": 116,
+        "h": 32
+      },
+      "tool-calendar": {
+        "x": 909,
+        "y": 1342,
+        "w": 140,
+        "h": 56
+      },
+      "tool-pantry": {
+        "x": 789,
+        "y": 1011,
+        "w": 140,
+        "h": 56
+      },
+      "tool-shopping-list": {
+        "x": 613,
+        "y": 1001,
+        "w": 140,
+        "h": 56
+      },
+      "tool-budget": {
+        "x": 857,
+        "y": 1219,
+        "w": 140,
+        "h": 56
+      },
+      "pstep-procure": {
+        "x": 671,
+        "y": 1178,
+        "w": 160,
+        "h": 44
+      },
+      "pstep-plan": {
+        "x": 724,
+        "y": 1378,
+        "w": 160,
+        "h": 44
+      },
+      "pstep-prep": {
+        "x": 871,
+        "y": 1524,
+        "w": 160,
+        "h": 44
+      },
+      "pstep-cook": {
+        "x": 1071,
+        "y": 1578,
+        "w": 160,
+        "h": 44
+      },
+      "domain-process": {
+        "x": 1371,
+        "y": 978,
+        "w": 200,
+        "h": 56
+      },
+      "proc-home-cooking": {
+        "x": 1071,
+        "y": 1178,
+        "w": 200,
+        "h": 56
+      },
+      "class-recipe": {
+        "x": 1471,
+        "y": 1178,
+        "w": 140,
+        "h": 40
+      }
+    },
+    "cameras": {
+      "default": {
+        "viewBox": "483 401 1410 1259"
+      },
+      "world-opener": {
+        "viewBox": "483 890 1118 770"
+      },
+      "read-context": {
+        "viewBox": "483 890 1118 770"
+      },
+      "take-actions": {
+        "viewBox": "483 890 1118 770"
+      }
+    }
+  },
+  "beats": [
+    {
+      "id": "world-opener",
+      "ctaKey": "e.cta.connect",
+      "worldView": true,
+      "visibleNodes": [
+        "domain-process",
+        "proc-home-cooking",
+        "pstep-procure",
+        "pstep-plan",
+        "pstep-prep",
+        "pstep-cook",
+        "class-recipe",
+        "tool-pantry",
+        "tool-calendar",
+        "tool-shopping-list",
+        "tool-budget"
+      ],
+      "visiblePredicates": [
+        "isA",
+        "hasStep",
+        "uses"
+      ]
+    },
+    {
+      "id": "read-context",
+      "ctaKey": "e.cta.plan",
+      "worldView": true,
+      "visibleNodes": [
+        "domain-process",
+        "proc-home-cooking",
+        "pstep-procure",
+        "pstep-plan",
+        "pstep-prep",
+        "pstep-cook",
+        "class-recipe",
+        "tool-pantry",
+        "tool-calendar",
+        "tool-shopping-list",
+        "tool-budget"
+      ],
+      "visiblePredicates": [
+        "isA",
+        "hasStep",
+        "uses"
+      ],
+      "streamingContextLines": [
+        "e.read.gathering",
+        "e.read.pantry",
+        "e.read.calendar",
+        "e.read.budget"
+      ]
+    },
+    {
+      "id": "take-actions",
+      "ctaKey": "e.cta.execute",
+      "worldView": true,
+      "visibleNodes": [
+        "domain-process",
+        "proc-home-cooking",
+        "pstep-procure",
+        "pstep-plan",
+        "pstep-prep",
+        "pstep-cook",
+        "class-recipe",
+        "tool-pantry",
+        "tool-calendar",
+        "tool-shopping-list",
+        "tool-budget"
+      ],
+      "visiblePredicates": [
+        "isA",
+        "hasStep",
+        "uses"
+      ],
+      "streamingContextLines": [
+        "e.read.gathering",
+        "e.read.pantry",
+        "e.read.calendar",
+        "e.read.budget"
+      ],
+      "actionCards": [
+        {
+          "toolId": "tool-calendar",
+          "iconKey": "calendar",
+          "titleKey": "e.actions.calMon.title",
+          "subtitleKey": "e.actions.calMon.subtitle"
+        },
+        {
+          "toolId": "tool-calendar",
+          "iconKey": "calendar",
+          "titleKey": "e.actions.calTue.title",
+          "subtitleKey": "e.actions.calTue.subtitle"
+        },
+        {
+          "toolId": "tool-calendar",
+          "iconKey": "calendar",
+          "titleKey": "e.actions.calTuePreheat.title",
+          "subtitleKey": "e.actions.calTuePreheat.subtitle"
+        },
+        {
+          "toolId": "tool-calendar",
+          "iconKey": "calendar",
+          "titleKey": "e.actions.calWed.title",
+          "subtitleKey": "e.actions.calWed.subtitle"
+        },
+        {
+          "toolId": "tool-calendar",
+          "iconKey": "calendar",
+          "titleKey": "e.actions.calFri.title",
+          "subtitleKey": "e.actions.calFri.subtitle"
+        },
+        {
+          "toolId": "tool-shopping-list",
+          "iconKey": "shopping",
+          "titleKey": "e.actions.shopLentils.title",
+          "subtitleKey": "e.actions.shopLentils.subtitle"
+        },
+        {
+          "toolId": "tool-shopping-list",
+          "iconKey": "shopping",
+          "titleKey": "e.actions.shopFennel.title",
+          "subtitleKey": "e.actions.shopFennel.subtitle"
+        },
+        {
+          "toolId": "tool-shopping-list",
+          "iconKey": "shopping",
+          "titleKey": "e.actions.shopCelery.title",
+          "subtitleKey": "e.actions.shopCelery.subtitle"
+        }
+      ],
+      "lintSkip": true
+    }
+  ]
+}
